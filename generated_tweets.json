@@ -1,0 +1,88 @@
+[
+  {
+    "tweet": "BREAKING: 81 MILLION Americans under air quality alerts as Canada wildfires rage out of control. Devastating impact on air quality, with no end in sight.",
+    "hashtags": [
+      "#CanadaWildfires",
+      "#AirQuality",
+      "#WildfireSmoke",
+      "#ClimateEmergency",
+      "#NorthAmericanWildfires"
+    ],
+    "article_url": "https://www.theguardian.com/world/2025/aug/05/wildfires-canada-us-air-quality-alerts",
+    "topics": [
+      "Wildfires in Canada and US",
+      "Air Quality"
+    ],
+    "source": "guardian",
+    "tweet_with_hashtags": "BREAKING: 81 MILLION Americans under air quality alerts as Canada wildfires rage out of control. Devastating impact on air quality, with no end in sight. #CanadaWildfires #AirQuality #WildfireSmoke #ClimateEmergency #NorthAmericanWildfires"
+  },
+  {
+    "tweet": "BREAKING: Trump fires head of jobs data after market plunge caused by new tariffs. Is a failed economic strategy to blame?",
+    "hashtags": [
+      "#TrumpEconomy",
+      "#BLSData",
+      "#TradeWar",
+      "#EconomicCrisis",
+      "#MarketCrash"
+    ],
+    "article_url": "https://www.bbc.com/news/articles/cvg3xrrzdr0o",
+    "topics": [
+      "Trump",
+      "BLS",
+      "jobs data"
+    ],
+    "source": "bbc",
+    "tweet_with_hashtags": "BREAKING: Trump fires head of jobs data after market plunge caused by new tariffs. Is a failed economic strategy to blame? #TrumpEconomy #BLSData #TradeWar #EconomicCrisis #MarketCrash"
+  },
+  {
+    "tweet": "History made! Magnus Carlsen takes home $250,000 at Esports World Cup, proving chess isn't just for boards anymore!",
+    "hashtags": [
+      "#EsportsWorldCup",
+      "#ChessEsports",
+      "#MagnusCarlsen",
+      "#Gamer",
+      "#Chess"
+    ],
+    "article_url": "https://www.bbc.com/news/articles/ce3jl1kgyv0o",
+    "topics": [
+      "Esports World Cup",
+      "chess"
+    ],
+    "source": "bbc",
+    "tweet_with_hashtags": "History made! Magnus Carlsen takes home $250,000 at Esports World Cup, proving chess isn't just for boards anymore! #EsportsWorldCup #ChessEsports #MagnusCarlsen #Gamer #Chess"
+  },
+  {
+    "tweet": "Meet EY's trailblazing female directors who are shattering glass ceilings in cybersecurity. 'We have lots of opportunities' for women in tech, says Julie McGourty.",
+    "hashtags": [
+      "#WomenInCybersecurity",
+      "#CybersecurityCareers",
+      "#GirlsInTech",
+      "#WomenInTech",
+      "#STEM"
+    ],
+    "article_url": "https://www.theguardian.com/tech-consulting-impacts/2025/jun/30/women-in-tech-how-role-models-at-ey-empower-success",
+    "topics": [
+      "cybersecurity",
+      "women in tech"
+    ],
+    "source": "guardian",
+    "tweet_with_hashtags": "Meet EY's trailblazing female directors who are shattering glass ceilings in cybersecurity. 'We have lots of opportunities' for women in tech, says Julie McGourty. #WomenInCybersecurity #CybersecurityCareers #GirlsInTech #WomenInTech #STEM"
+  },
+  {
+    "tweet": "UK watchdog bans misleading heat pump adverts amid government funding confusion. Consumers urged to verify heat pump costs before making a decision.",
+    "hashtags": [
+      "#HeatPumpCrisis",
+      "#EnergyEfficiency",
+      "#GreenEnergyFunding",
+      "#UKGovernment",
+      "#CostOfLivingCrisis"
+    ],
+    "article_url": "https://www.theguardian.com/business/2025/aug/06/two-misleading-heat-pump-adverts-banned-uk-watchdog",
+    "topics": [
+      "heat pumps",
+      "government funding"
+    ],
+    "source": "guardian",
+    "tweet_with_hashtags": "UK watchdog bans misleading heat pump adverts amid government funding confusion. Consumers urged to verify heat pump costs before making a decision. #HeatPumpCrisis #EnergyEfficiency #GreenEnergyFunding #UKGovernment #CostOfLivingCrisis"
+  }
+]

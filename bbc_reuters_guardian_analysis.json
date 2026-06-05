@@ -1,0 +1,980 @@
+{
+  "crawl_metadata": {
+    "started": "2025-09-06T11:53:29.765442",
+    "target_sites": [
+      "bbc",
+      "reuters",
+      "guardian"
+    ],
+    "method": "Multi-Site Scraping + AI Analysis",
+    "model_used": "llama3.2:latest",
+    "version": "4.0-MULTISITE",
+    "completed": "2025-09-06T11:53:54.264097",
+    "success": true,
+    "total_articles": 19
+  },
+  "sites": {
+    "bbc": {
+      "site_name": "bbc",
+      "base_url": "https://www.bbc.com",
+      "total_articles": 5,
+      "articles": [
+        {
+          "url": "https://www.bbc.com/news/articles/czxwl15w2qko",
+          "title": "Putin rejects Western security in Ukraine, warning troops would be target",
+          "content": "Russian President Vladimir Putin has rejected Western proposals for a \"reassurance force\" in Ukraine the day after any ceasefire comes into place, following a Paris summit aimed at finalising plans for security guarantees.French President Emmanuel Macron said 26 of Ukraine's allies had formally committed to deploying troops \"by land, sea or air\" to help provide security the moment fighting was brought to a halt.He did not detail any of the countries involved.Putin sought to quash the allies' initiative, with a warning that any troops deployed to Ukraine would be \"legitimate targets\", especially if they appeared now, even though there are no plans for an immediate deployment. There seems little hope of a ceasefire for now, after last month's summit in Alaska between Putin and US President Donald Trump briefly raised hopes of a meeting with Ukraine's Volodymyr Zelensky and a potential peace deal.Putin said on Friday he was ready for contact with the Ukrainian leader \"but I do not see much point. Why? Because it is nearly impossible to reach agreement with the Ukrainian side on key issues\".Trump then posted on social media that it \"looks like we've lost India and Russia to deepest, darkest China\", above an image of the three countries' leaders at a summit in Tianjin on Tuesday.Putin's spokesman, Dmitry Peskov, praised Trump's \"very constructive efforts\" in finding a solution, but attacked \"the outrageous efforts of European countries to provoke continuation of the war\".Since the Alaska meeting, the \"Coalition of the Willing\" - led by the UK and France - has been working intensively on providing Kyiv with guarantees if an agreement is reached. These would involve strengthening Ukraine's military as well as providing a \"reassurance force\" to patrol any deal.Macron stressed any troops would be deployed to prevent \"any new major aggression\" and not at the front line. The force \"does not have the will or the objective of waging war against Russia\", he said.Zelensky described the decisions taken at Thursday's Paris meeting as the first concrete step and said on Friday that thousands of foreign troops would be deployed, although it was premature to talk about it.The US has not given details of its involvement. The French president said that would be finalised in the coming days.Trump recently indicated that US backing could \"probably\" come in the form of air support, and although he made no comment after the Paris summit,Zelensky said he had spoken to the US leaderabout \"maximum protection for Ukraine's skies\".Trump said he was \"having a very good dialogue\" with Putin and planned to speak to him in the near future. Putin confirmed on Friday that he had \"an open dialogue\" with the American president. Kyiv believes a ceasefire should be agreed in Ukraine before any attempt at securing a broader peace deal, although Russia disagrees.Answering questions at an economic forum in Vladivostok in Russia's far east, Putin argued that \"if decisions are reached that will lead... to long-term peace, then I simply don't see the point in [foreign troops'] presence [in Ukraine]\". He added that Russia would comply with any decisions leading to long-term peace \"in full\".Ukraine and its Western allies are unlikely to find his words convincing.Putin also maintained he was ready to host a summit with Ukraine in Moscow, and offered to provide security.When the BBC's Steve Rosenberg suggested to Putin's spokesman that the proposal indicated that Russia was more interested in Ukraine's capitulation than a peace deal, Peskov answered: \"Not at all, not at all. He's invited to Moscow to talk, not to capitulate.\"Zelensky has already ridiculed Moscow's idea as proof that Putin is not serious. Several neutral capital cities have been suggested instead, but Putin has complained of \"excessive demands\".\"We support any format, bilateral meeting, trilateral meeting, I believe that Russia does everything to defer it,\" Zelensky said.Western leaders also believe that Russia",
+          "source": "bbc",
+          "extracted_at": "2025-09-06T11:53:33.369683",
+          "word_count": 1113,
+          "category": "general",
+          "ai_analysis": {
+            "headline": "Analysis failed",
+            "summary": "Could not analyze content",
+            "key_topics": [],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": []
+          },
+          "summary": "Could not analyze content",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c3gjyl7xvymo",
+          "title": "The music-loving duchess who became a primary school teacher in Hull",
+          "content": "The Duchess of Kent, whohas died at the age of 92, carried out her royal duties with the minimum of fuss.She was best known to most of the public as the elegant woman who presented the trophies at Wimbledon each year, once famously having to comfort a distraught losing finalist.She became the first member of the Royal Family to convert to Catholicism since the Act of Settlement in 1701 - but that was not, perhaps, her most surprising decision.Recognising that her twin passions were music and children, she quietly withdrew from royal life and took a job as a music teacher at a primary school in Kingston upon Hull.She even stopped using the title Her Royal Highness. In the staff room she was simply \"Kath\", and to the children \"Mrs Kent\". Katharine Lucy Mary Worsley was born in Yorkshire in 1933. Home was Hovingham Hall, a grand manor house that had been in the family for centuries.She was not royal, but the Worsleys were wealthy. Her grandfather, John Brunner, had founded the paint and chemical company that evolved into ICI. With her brothers sent away to boarding school, Katharine's childhood was a lonely one. During World War Two, her mother and elderly governess were frequently her only companions.She took refuge in the hills and moorlands of Yorkshire; the photographer Cecil Beaton, a regular visitor, described her as \"the perfect outdoor girl\". At the age of 10, she was allowed to go to school - first St Margaret's in York and, later, Runton Hill in Norfolk.Runton Hill was a bleak establishment, but Katharine was introduced to music, her lifelong passion. She learned to play the piano and violin, and - gifted with a beautiful voice - took singing lessons.On leaving, she failed to gain a place at the Royal Academy of Music, and instead went to Miss Hubler's Finishing School in Oxford. Despite her lack of qualifications, her parents found her employment at an exclusive kindergarten - but their real focus remained finding her a husband.As a beautiful, wealthy debutante, Katharine was introduced to many of the most eligible young men of the 1950s - and she met Prince Edward, Duke of Kent, a grandson of George V.At the time of his birth, Prince Edward had been sixth in line to the throne - close enough to make it legally necessary for the home secretary to attend the birth, to verify any future claim to the monarchy.Prince Edward was fresh out of Sandhurst and serving as an army officer at Catterick, not far from her family home - but his mother, Princess Marina, was said to have disapproved of their relationship. She may have been rich, but Katharine was still a commoner. The duke was sent to Germany to cool his ardour, but the imposed distance failed to quench the flame.Katharine and a friend went on a greyhound bus trip to Mexico. The journey took several months, but - on reaching their final destination - she found a bunch of flowers waiting for her.The card that came with it said \"E\". The couple announced their engagement in March 1961, and married a month later. To add insult to family injury, they decided not to use Westminster Abbey or St Paul's Cathedral for the ceremony. Instead, friends and family were invited to York Minster - a venue that had last hosted a royal marriage in 1328.The newspapers couldn't get enough of the newest member of the Royal Family, and Katharine did not disappoint.On the eve of the wedding, she was photographed wearing the most fashionable garment of the 1960s: the miniskirt. And the wedding itself was a glittering affair, with Noel Coward and Douglas Fairbanks Jr adding Hollywood sparkle and Queen Elizabeth II leading a procession of the royal families of Europe.At the reception, Prince Juan Carlos of Spain and Princess Sophia of Greece found themselves seated next to each other. One slow foxtrot later, they were on course to become King and Queen of Spain.",
+          "source": "bbc",
+          "extracted_at": "2025-09-06T11:53:33.459380",
+          "word_count": 664,
+          "category": "general",
+          "ai_analysis": {
+            "headline": "Analysis failed",
+            "summary": "Could not analyze content",
+            "key_topics": [],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": []
+          },
+          "summary": "Could not analyze content",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c4g6wnzqgn2o",
+          "title": "Lack of charging facilities a 'barrier' for electric lorries",
+          "content": "Sitting in the cab of an electric lorry for the first time, I am struck by the silence.The hum of the electric motor is imperceptible, and it is only at speed that the sound of the rolling wheels on the road breaks through.Liam Ely is driving. He's been with his firm, Welch's Transport, for four years. This Renault e-Tech T is his primary workspace – one of the UK's first electric heavy goods vehicles (eHGVs).The firm has three in a fleet of 70 otherwise diesel lorries. Based in Duxford, Cambridgeshire, Welch operates across the UK.Of the driving experience you get from an eHGV, Liam tells me he enjoys appreciates the \"instant torque\" helping him to pull away at junctions.He also describes a \"very smooth uptake of power\". That's how it feels for me in the passenger seat.This truck is as powerful as its diesel cousins, but the range is much more limited. Hauling a full load, these cabs can go as far as 200 miles (320km) on one charge, while the range of a diesel truck could be as much as 1,500 miles.So Welch limits its three eHGVs to regional excursions within about two hours of the main depot - a radius of 160km.Within that range, the mileage cost is cheaper than diesel - although it's complicated when taking account other factors, such as higher capital costs, lower maintenance costs and the unclear impact of depreciation.Liam highlights the operational challenges that being limited to 160km brings. \"The range is the main thing – trying to plan that into your routes. It brings in differences for planning operations, as well as for me as the driver.\" But then it's cleaner. There are no tailpipe emissions, and electric lorries also draw their power increasingly from renewable sources of energy.Last year, renewable energy accounted for50.8% of electricity generationin the UK, the first time it had exceeded half. And the figure globally in 2024 was 40%,according to one study.The environmental aspect of eHGVs appeals to some operators, and especially their customers.Liam's assignment when I joined him was to collect samples and equipment from the British Antarctic Survey's (BAS's) research ship Sir David Attenborough, which was docked at the Port of Harwich in Essex. And then deliver them to the BAS warehouse near Cambridge.BAS, the UK government organisation for polar research, is working towards a target of net zero by 2040. So it says that the collaboration with Welch and its electric haulage is \"key to achieving that goal\". Road freight is an essential part of the supply chain, essentially everywhere in the world. And every year millions of lorries cross borders, many of them on long-haul routes.So why not use eHGVs which just stop and recharge as necessary? After 200 miles drivers are likely to need a break in any case. There are two big obstacles.Firstly, specialist public charging facilities for eHGVs are currently few and far between; not just in the UK, but across Europe, and in much of the world.Presently there are just two that are said to be operational in the UK,although many more are planned.Meanwhile, there are now 1,100 public charging points for eHGVs across western Europe, including the UK, according to one study, which said that\"expansion is essential\".The other big issue is that the price of public charging for eHGVs is currently high. At the time of writing, Welch's Transport was paying 17 pence per kilowatt hour (KWh) to charge at its base. This compares with 79 pence per KWh, the price offered by one of the public charging sites.\"The main barrier to operating our eHGV fleet more nationally is infrastructure,\" says Welch's managing director Chris Welch, the great grandson of the founder.\"There are very few HGV accessible public charging points. Add to that the pricing points of said infrastructure, it's a very hard equation to crack.\"All this means eHGVs struggle to compete on the vehicle sales market, especially amongst long-haul operators. The capital cost, for a vehicle alone, is two or three times more th",
+          "source": "bbc",
+          "extracted_at": "2025-09-06T11:53:34.150812",
+          "word_count": 979,
+          "category": "general",
+          "ai_analysis": {
+            "headline": "Analysis failed",
+            "summary": "Could not analyze content",
+            "key_topics": [],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": []
+          },
+          "summary": "Could not analyze content",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c1jzl1lw4y1o",
+          "title": "Jaguar Land Rover staff to stay at home in cyber attack fallout",
+          "content": "Jaguar Land Rover (JLR) has instructed factory staff to stay at home until at least Tuesday as the company continues to grapple with the fallout from a cyber attack.The attack at the weekend forced the company to take vital IT systems offline, which has affected car sales and production.Production remains halted at car factories in Halewood on Merseyside and Solihull in the West Midlands, as well as at its engine manufacturing centre in Wolverhampton.The situation remains under review and output could remain suspended for longer. Car sales have also been heavily disrupted, although the BBC understands some transactions have been able to take place.JLR, which is owned by India's Tata Motors, shut down its systems on Sunday in order to limit potential damage from the cyber attack.It is now working to restore them in a controlled manner, but this is understood to be a highly complex process. It is also introducing work-arounds for systems that remain offline.The attack occurred at what is traditionally a popular time for consumers to take delivery of a new vehicle. The latest batch of new registration plates became available on 1 September.The disruption extends well beyond JLR's own production lines, with its network of parts suppliers also forced to restrict their operations. Some have complained of a lack of transparency from the company.Some repair garages have also warned that existing Jaguar or Land Rover owners may face delays if their cars need new parts.James Wallis of Nyewood Express, an independent garage in West Sussex that repairs and services Land Rovers, told the BBC's Today programme that he \"can't look up what I need to repair cars\".\"Essentially the parts list is a giant database of items that relates to every single car,\" he said. \"And if I can't find the parts, I can't buy them. I can't fix the car.\"He added: \"If you need parts which come from just one source and you can't find them, you can't order them. The job stops. You cannot repair the car. The car sits idle, and the poor old customer has to wait.\"Land Rover dealers and repair specialists across the world are affected. Alan Howard, a Londoner who runs a Land Rover parts specialist in Tasmania, Australia, said he has \"no idea\" when the disruption will end.\"Even though I'm an independent here all the way down in Tasmania, I use exactly the same software as a Land Rover dealer in London,\" he told the BBC's World Business Report. \"Monday morning we [came] in and the system is down.\"There are some third-party sellers, Mr Howard said, but many of them only sell older parts.\"We just can't get access to the parts programme,\" he said. \"We have to use a bit of ingenuity.\" On Wednesday a hacker group which was also responsible for a highly damaging attack on Marks and Spencer earlier in the yearsaid it had infiltrated JLR's systems.The group of young English-speaking hackers – who are thought to be teens calling themselves \"Scattered Lapsus$ Hunters\" – told the BBC how they allegedly accessed the car maker but have not revealed if they successfully stole private data from JLR or installed malicious software onto the company's network.The group posted two images, which showed apparent internal instructions for troubleshooting a car charging issue and internal computer logs.A security expert said those screenshots suggested the group had access to information they should not have.JLR says it is investigating the hack, but there is no evidence at this stage any customer data has been stolen.In 2023, as part of an effort to \"accelerate digital transformation across its business\", JLR signed a five-year, £800m deal with corporate stablemate Tata Consultancy Services to provide cybersecurity and a range of other IT services.The halt in production is a fresh blow to the firm which recently revealed a slump in profits attributed to an increase in costs caused by US tariffs.",
+          "source": "bbc",
+          "extracted_at": "2025-09-06T11:53:34.824027",
+          "word_count": 644,
+          "category": "general",
+          "ai_analysis": {
+            "headline": "Analysis failed",
+            "summary": "Could not analyze content",
+            "key_topics": [],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": []
+          },
+          "summary": "Could not analyze content",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c5yk810pgkko",
+          "title": "Mark Zuckerberg - no, not that one - sues Facebook for account shutdowns",
+          "content": "A US lawyer with the same name as Facebook founder Mark Zuckerberg is suing the social media platform, arguing it keeps suspending his account while falsely accusing him of \"impersonating a celebrity\".Mark S Zuckerberg says his account has been disabled five times over the past eight years, and it has cost him thousands of dollars in lost business.The Indiana bankruptcy attorney's lawsuit states that he has been practising law for 38 years - ever since Mark E Zuckerberg, now one of the richest men in the world, was a toddler.Meta said it had reinstated the lawyer's account and was taking steps to prevent the mistake recurring. \"It's not funny,\" Mr Zuckerbergtold WTHR-TVin Indianapolis, Indiana. \"Not when they take my money.\"The lawsuit, filed in Marion Superior Court, argues that Facebook parent company Meta is in breach of contract because he paid $11,000 (£8,200) for advertising that was improperly taken down.\"It's like buying a billboard on the side of the highway, paying the people for the billboard and then they come and put a giant blanket over it and you don't get the benefit of what you paid for,\" he told WTHR. Emails with Facebook that Mr Zuckerberg shared with local media indicate the company had accused him of not using his \"authentic name\".He said that he has submitted his photo ID, his credit cards, and multiple images of his face in order to prove his identity.\"I'm Mark Steven. And he's Mark Elliot,\" Mr Zuckerberg told WTHR.His account was shut down in May, and only restored after his lawsuit was filed.In a statement, the company said it had \"reinstated Mark Zuckerberg's account, after finding it had been disabled in error\".\"We appreciate Mr Zuckerberg's continued patience on this issue and are working to try and prevent this from happening in the future.\"Mr Zuckerberg, who specialises in bankruptcy law, starteda websiteto track mix-ups over his name, including the time he was inadvertently sued by the state of Washington for abuse.",
+          "source": "bbc",
+          "extracted_at": "2025-09-06T11:53:34.895794",
+          "word_count": 326,
+          "category": "general",
+          "ai_analysis": {
+            "headline": "Analysis failed",
+            "summary": "Could not analyze content",
+            "key_topics": [],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": []
+          },
+          "summary": "Could not analyze content",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        }
+      ],
+      "site_summary": {
+        "total_articles": 5,
+        "sources_covered": 1,
+        "source_distribution": {
+          "bbc": 5
+        },
+        "category_distribution": {
+          "general": 5
+        },
+        "top_topics": [],
+        "top_entities": [],
+        "sentiment_analysis": {
+          "positive": 0,
+          "negative": 0,
+          "neutral": 5
+        },
+        "urgency_analysis": {
+          "high": 0,
+          "medium": 5,
+          "low": 0
+        },
+        "avg_word_count": 745.2
+      }
+    },
+    "reuters": {
+      "site_name": "reuters",
+      "base_url": "https://www.reuters.com",
+      "total_articles": 4,
+      "articles": [
+        {
+          "url": "https://www.reuters.com/business/feds-goolsbee-says-hes-undecided-sept-rate-cut-defends-fed-independence-2025-09-05/",
+          "title": "Fed's Goolsbee says he's undecided on Sept rate cut, defends Fed independence",
+          "content": "Sept 5 (Reuters) - Federal Reserve Bank of Chicago President Austan Goolsbee, speaking Friday after data showed further job-market weakening, said he is still undecided whether September is the right timing for an interest rate cut, while also defending the need to keep the U.S. central bank insulated from short-term political pressure.",
+          "source": "reuters",
+          "extracted_at": "2025-09-06T11:53:42.089056",
+          "word_count": 52,
+          "category": "business",
+          "ai_analysis": {
+            "headline": "Analysis failed",
+            "summary": "Could not analyze content",
+            "key_topics": [],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": []
+          },
+          "summary": "Could not analyze content",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.reuters.com/sports/tennis/sinner-downs-auger-aliassime-blockbuster-us-open-final-with-alcaraz-2025-09-06/",
+          "title": "Sinner downs Auger-Aliassime for blockbuster US Open final with Alcaraz",
+          "content": "NEW YORK, Sept 5 (Reuters) - Defending champion Jannik Sinner battled past 25th seed Felix Auger-Aliassime 6-1 3-6 6-3 6-4 in the U.S. Open semi-finals on Friday to set up a blockbuster title clash with Carlos Alcaraz and renew one of the sport's most compelling rivalries.",
+          "source": "reuters",
+          "extracted_at": "2025-09-06T11:53:42.310816",
+          "word_count": 46,
+          "category": "sports",
+          "ai_analysis": {
+            "headline": "Analysis failed",
+            "summary": "Could not analyze content",
+            "key_topics": [],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": []
+          },
+          "summary": "Could not analyze content",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.reuters.com/business/autos-transportation/inside-teslas-1-trillion-pay-proposal-ceo-elon-musk-2025-09-05/",
+          "title": "Inside Tesla's $1 trillion pay proposal for CEO Elon Musk",
+          "content": "Sept 5 (Reuters) - Tesla(TSLA.O), opens new taboutlined a$1 trillioncompensation plan for CEO Elon Musk on Friday, which pays out if he is able to grow the EV company's market capitalization from about $1.1 trillion to $8.5 trillion and to hit several operational targets.",
+          "source": "reuters",
+          "extracted_at": "2025-09-06T11:53:43.449320",
+          "word_count": 44,
+          "category": "business",
+          "ai_analysis": {
+            "headline": "Analysis failed",
+            "summary": "Could not analyze content",
+            "key_topics": [],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": []
+          },
+          "summary": "Could not analyze content",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.reuters.com/world/india/gold-nears-record-3600oz-level-weak-us-jobs-data-fuels-rate-cut-bets-2025-09-05/",
+          "title": "Gold nears record $3,600/oz level as weak US jobs data fuels rate-cut bets",
+          "content": "Sept 5 (Reuters) - Gold's powerful rally took on fresh legs on Friday, with prices just cents away from $3,600 per ounce, as weak U.S. jobs data further raised expectations for bullion-supportive Federal Reserve rate cuts.",
+          "source": "reuters",
+          "extracted_at": "2025-09-06T11:53:42.851667",
+          "word_count": 36,
+          "category": "world",
+          "ai_analysis": {
+            "headline": "Analysis failed",
+            "summary": "Could not analyze content",
+            "key_topics": [],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": []
+          },
+          "summary": "Could not analyze content",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        }
+      ],
+      "site_summary": {
+        "total_articles": 4,
+        "sources_covered": 1,
+        "source_distribution": {
+          "reuters": 4
+        },
+        "category_distribution": {
+          "business": 2,
+          "sports": 1,
+          "world": 1
+        },
+        "top_topics": [],
+        "top_entities": [],
+        "sentiment_analysis": {
+          "positive": 0,
+          "negative": 0,
+          "neutral": 4
+        },
+        "urgency_analysis": {
+          "high": 0,
+          "medium": 4,
+          "low": 0
+        },
+        "avg_word_count": 44.5
+      }
+    },
+    "guardian": {
+      "site_name": "guardian",
+      "base_url": "https://www.theguardian.com",
+      "total_articles": 10,
+      "articles": [
+        {
+          "url": "https://www.theguardian.com/tech-consulting-impacts/2025/jun/30/women-in-tech-how-role-models-at-ey-empower-success",
+          "title": "‘We have lots of opportunities’: how women working in tech are empowered by role models at EY",
+          "content": "When Julie McGourty was speaking at a tech conference recently she noticed something different about the room. “It was very nice to look out at the audience and see that the vast majority of them were female,” says the EY director, cybersecurity. “That’s something I’ve never seen at any conference I’ve been to in the last 20 years – when the audiences were always mostly male – so it was really inspiring to see that shift.” EY is leading that shift, thanks to its strategic focus on empowering women in their careers. McGourty’s been in cyber for 20 years and at previous companies she was often the only woman in a team, but this isn’t the case at EY, where women are “very much empowered”, as shown by the large number of female partners it holds. EY cybersecurity partner, Shriparna Ghosh, agrees. Although women can still be under-represented in the cybersecurity field, she says her experience at EY “has been nothing short of extraordinary”, because she’s worked alongside “so many experienced female cyber leaders”. McGourty says the “variety” of her work is her favourite aspect of it. She loves it because “no two days are the same”. She works with clients across all different sectors, from government and utilities, through to big high street retailers and supermarkets. “You can see the difference that our work makes out there,” she says, “and that’s so interesting and fulfilling.” At the start of her career, she wondered if IT was “really just sitting in front of a screen all day and interacting with technology”, but her role actually means she interacts with people as much as technology and there are many other positions in cybersecurity that are “very, very people oriented”, she says. “People would be surprised by the amount of time I spend in my week travelling around the UK to visit clients,” she says. She holds workshops and discussions with people right up to chief executive level, educating them about cybersecurity. “It’s a part of the role that I really do enjoy.” EY partner Kanika Seth agrees cybersecurity is evolving and soft skills are becoming more in-demand: “Cyber isn’t just about technology – it’s also about people,” she says. “There’s a common belief that you need to be highly technical to succeed in cybersecurity. But human and social aspects of cybersecurity are key in preventing and mitigating threats. A deep understanding of the business you’re protecting is also a crucial part of cybersecurity.” McGourty says she relishes the “independence and autonomy” she’s given to manage her time and her working week. “I think this is why people here are so energised and why we enjoy the culture,” she adds. “EY wants to find good people and make sure they stay.”",
+          "source": "guardian",
+          "extracted_at": "2025-09-06T11:53:49.467776",
+          "word_count": 459,
+          "category": "general",
+          "ai_analysis": {
+            "headline": "Analysis failed",
+            "summary": "Could not analyze content",
+            "key_topics": [],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": []
+          },
+          "summary": "Could not analyze content",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.theguardian.com/commentisfree/2025/sep/04/keir-starmer-angela-rayner-public-deputy-prime-minister",
+          "title": "Keir Starmer may be the judge of Angela Rayner’s fate – but the public is the jury",
+          "content": "It didn’t take them long to find her. Spray-painted on the wall outside Angela Rayner’s new flat in Hove, East Sussex, in purple, red and yellow, thegraffiti variously read“Tax evader Rayner” and “Bitch”. Politics comes scarily close to home these days, and that in turn makes politicians much more wary than they used to be of revealing anything about their home lives. Keir Starmer’s old house wassubjected to an alleged arson attack, the man whoultimately murderedthe Tory MP David Amess had previously staked outMichael Gove’s family home, and three years ago a man was jailed for telling Rayner that he knew where she lived so she had better “watch your back and your kids”. That’s not an excuse for how the deputy prime minister may have reacted when journalists started sniffing around her new post-divorce life by the sea, leading topictures of the Hove flatand her children’s family home in Ashton-under-Lyne appearing in the papers, and ultimately to her having to lift a court order protecting the privacy of her disabled son in order to explain exactly how she ended up apparently underpaying £40,000 in stamp duty on the new flat. Politicians must be accountable,as Rayner herself acknowledged, which remains true even if accountability means getting photographed drinking wine on the beach in your Dryrobe by an amused Daily Mail reader, journalists figuring out that you now live there, followed by the excruciating public unravelling of custody arrangements and post-divorce provision for a child with profound special needs. But a little accountability is long overdue, too, for all those who have remorselessly ratcheted up the temperature in British politics to the point of someone scrawling “Bitch” on the deputy prime minister’s home. All that said, a Labour housing secretary who has famously advocated for higher taxes getting her own taxes wrong – even if it was by mistake, as she claims, after faithfully following legal advice that has since been contradicted by a specialist tax lawyer – weeks before a likely tax-raising budget looks objectively terrible, and more so given it’s only months since the junior housing ministerRushanara Ali quitafter she allegedly evicted tenants from her rental property and then hiked the rent. If a forthcoming investigation by the ministerial ethics watchdog finds Rayner deliberately avoided any form of tax – for some are already questioning theinheritance tax implicationsof the family trust created to look after a compensation payout for her disabled son, to which she sold her stake in the family home before using the proceeds to buy in Hove – then she will simply have to go. But if the verdict is anything less cut and dried than vindication or damnation, then her future will depend in large part on how Downing Street thinks the nation feels not just about taxes or integrity in public life, or difficult personal lives, but about Rayner herself. And that’s not a simple question. Her famouslytough and scrappy startin life means she evokes both outrageous snobbery in some quarters and admiration for what she’s overcome in others. The Liberal Democrat leader, Ed Davey, strikinglyrefused to call for her resignation, saying his and his wife’s biggest worry was providing for their own disabled son’s care after they have gone, and there will undoubtedly be much sympathy among parents caught in equally sad and complex situations. But some parents will get no further than the words “family trust” before bitterly concluding that her life is nothing like theirs. Some will see a witch-hunt, others a comeuppance. Rayner herself looked distraughtin parliament on Wednesday, sitting pale and mute as the prime minister some had expected her one day to usurprose to her defence. Until very recently, Rayner was viewed as the rising power in the cabinet, with colleagues noting that when she asks for something, she usually gets it. Popular with members, powerfully networked in the union movement and boasting her own elected",
+          "source": "guardian",
+          "extracted_at": "2025-09-06T11:53:49.411268",
+          "word_count": 890,
+          "category": "general",
+          "ai_analysis": {
+            "headline": "Analysis failed",
+            "summary": "Could not analyze content",
+            "key_topics": [],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": []
+          },
+          "summary": "Could not analyze content",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.theguardian.com/us-news/2025/sep/05/ruling-end-protections-haitian-venezuelan-trump",
+          "title": "Judge blocks ending of legal protections for 1m Venezuelans and Haitians in US",
+          "content": "A federal judge on Friday ruled against theTrump administrationfrom ending temporary legal protections that have granted more than 1 million people fromHaitiandVenezuelathe right to live and work in the United States. The ruling by US district judge Edward Chen ofSan Franciscofor the plaintiffs means that 600,000 Venezuelans whose temporary protections expired in April or whose protections were about to expire on 10 September have status to stay and work in the United States. Chen said the actions of the Department of Homeland Security (DHS) secretary, Kristi Noem, in terminating and vacating three extensions granted by the previous administration exceeded her statutory authority and were arbitrary and capricious. The DHS did not immediately respond to an email seeking comment. Friday’s ruling came after an appeals courtblockedDonald Trump’s plans to end protections for 600,000 people from Venezuela who have permission to live and work in the US, saying that plaintiffs were likely to win their claim that the Trump administration’s actions were unlawful. That appellate court ruling on 29 August came after Chen in March ruled that the plaintiffs were likely to prevail on their claim that the administration had overstepped its authority in terminating the protections. Temporary protected status (TPS) is a designation that can be granted by the homeland security secretary to people in the US if conditions in their homelands are deemed unsafe for return due to a natural disaster, political instability or other dangerous conditions. Designations are granted for terms of six, 12 or 18 months, and extensions can be granted as long as conditions remain dire. The status prevents holders from being deported and allows them to work.Soon after taking office, Noem reversed three extensions granted by the previous administration to immigrants from Venezuela and Haiti, prompting the lawsuit. Noem said that conditions in both Haiti and Venezuela had improved and that it was not in the national interest to allow migrants from the countries to stay on for what is a temporary program.Millions of Venezuelans have fled political unrest, mass unemployment and hunger.Venezuelais mired in a prolonged crisis brought on by years of hyperinflation, political corruption, economic mismanagement and an ineffectual government.Haitiwas first designated for TPS in 2010 after a catastrophic magnitude 7.0 earthquake killed and wounded hundreds of thousands of people, and left more than 1 million homeless. Haitians face widespread hunger and gang violence.",
+          "source": "guardian",
+          "extracted_at": "2025-09-06T11:53:49.504989",
+          "word_count": 390,
+          "category": "general",
+          "ai_analysis": {
+            "headline": "Analysis failed",
+            "summary": "Could not analyze content",
+            "key_topics": [],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": []
+          },
+          "summary": "Could not analyze content",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.theguardian.com/science/2025/sep/05/gamechanger-new-research-heart-conditions-conference-madrid",
+          "title": "Drugs, diet and AI: the ‘gamechanger’ new findings on tackling heart conditions",
+          "content": "Doctors, scientists and researchers have shared new findings on ways to tackle heart conditions at the 2025 European Society of Cardiology annual meeting, the world’s largest heart conference. The event in Madridwas attended by 33,000 health professionals from 169 countries. More than 1,100 sessions featured “gamechanger” research, new guidelines and groundbreaking trials. “This year’s ESC congress marks a turning point: cardiology has never been more dynamic, interdisciplinary, and patient-centred,” said Prof Felix Mahfoud, chair of the ESC communications committee. “Never before have we seen such a high number of late-breaking trials from across all fields of cardiology presented and simultaneously published in top journals, informing clinical decision-making and improving patient care.” Here is a roundup of the key takeaways. Doctors in Madridhailed a new pillfor patients with high blood pressure resistant to existing medication as a “gamechanger” and a “triumph of science”. Globally, 1.3 billion people have hypertension and in half of cases, their high blood pressure is uncontrolled or resistant to existing treatments. They face a much higher risk of heart attack, stroke, kidney disease and early death. A new drug – baxdrostat – can significantly lower blood pressure in these people whose levels remain dangerously high despite taking several medicines.",
+          "source": "guardian",
+          "extracted_at": "2025-09-06T11:53:49.797125",
+          "word_count": 202,
+          "category": "technology",
+          "ai_analysis": {
+            "headline": "Analysis failed",
+            "summary": "Could not analyze content",
+            "key_topics": [],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": []
+          },
+          "summary": "Could not analyze content",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.theguardian.com/world/2025/sep/06/israeli-arms-manufacturer-elbit-systems-closes-uk-facility-targeted-by-palestine-action",
+          "title": "Israeli arms manufacturer closes UK facility targeted by Palestine Action",
+          "content": "An Israeli arms manufacturer’s facility in Bristol which was repeatedly targeted byPalestine Actionappears to have closed unexpectedly. The Elbit Systems UK site in the Aztec West business park was the subject of dozens of protests by Palestine Action, including on 1 July, days before the direct action groupwas banned under the Terrorism Act. Elbit has held the lease since 2019 and it was not due to expire until 2029. The protests included blockades using lock-ons, occupying the roof, smashing windows and dousing the site in red paint. Elbit Systems UK is a subsidiary of Elbit Systems, which is Israel’s largest arms producer. Elbit Systems, which had revenues of $6.8bn (£5bn) last year, describes itself as the “backbone” of theIsraelDefense Force’s (IDF’s) drone fleet, which has been used extensively in the assault on Gaza. Its portfolio also includes systems for military aircraft and helicopters, armed remote control boats, land vehicles and for command and control. Elbit Systems UK did not respond to the Guardian’s request for comment about the status of the site. But the property, located within a commercial and industrial park on the outskirts of Bristol where the M5 and M4 meet, was deserted when the Guardian visited this week. There were no staff present aside from a security guard stationed in a vehicle parked outside the premises. The site was previously owned by Somerset Council, which was also targeted by Palestine Action before selling the property last year. The Guardian attempted to contact the current landlords. Fences and barriers had been put up around the site after it was targeted by protesters.",
+          "source": "guardian",
+          "extracted_at": "2025-09-06T11:53:49.849009",
+          "word_count": 264,
+          "category": "world",
+          "ai_analysis": {
+            "headline": "Analysis failed",
+            "summary": "Could not analyze content",
+            "key_topics": [],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": []
+          },
+          "summary": "Could not analyze content",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.theguardian.com/news/2025/sep/04/bank-robber-scholar-knoxville-change-addiction",
+          "title": "From bank robber to scholar: the Knoxville dropout fighting to change how we see addiction",
+          "content": "Kirsten Smith was 16 when a boy from school injected her with morphine, 18 when she and a date Googled how to crush up and inject themselves with oxycodone, and 19 when she first shot up heroin. Living in Knoxville, Tennessee and modelling herself on Pulp Fiction’s freewheeling Mia Wallace, Smith spent her days experimenting with alcohol, cannabis, ecstasy, mushrooms, LSD and benzodiazepines. She read Kurt Vonnegut and the Beats, and wrote poems on an actual typewriter while listening to the Velvet Underground. For Smith, as for thousands of Americans who came of age in the early 2000s, drug use was a seemingly harmless lifestyle choice. That is, until she ran out of money. After Smith dropped out of high school and started regularly using heroin, she was caught stealing credit cards and chequebooks from a boyfriend’s wealthy parents, from a family friend at church and from her grandmother. On probation for two years, and forced by her parents into a month-long stay at an addiction treatment facility, Smith felt, for the first time, ashamed. Returning to school was supposed to be Smith’s lifeline. She went to community college and got a job as a waiter at Charlie’s, a local restaurant chain. Then, in the summer of 2004, she met Brad Renfro, who had starred as a child actor in Hollywood films such as The Client and Sleepers. He introduced her to smoking crack cocaine and the best heroin she had ever known. After three months together, Smith began to wonder whether she would be a junkie for the rest of her life. One day, standing in the living room of Renfro’s downtown boarding house, Smith watched him struggle to find a vein. Blood ran down his arm as he plugged in the dregs of his cocaine supply, a residue shot that Smith called a “low sad point in an addict’s life”. For her, Renfro had crossed a line into the shadowlands of compulsion. It was over between them. (Smith didn’t hear of Renfro again until he died of an overdose in 2008.) While waiting on tables at Charlie’s, Smith met a young man named Michael, who had grown up in the same suburb as her. Michael was quiet and kept mostly to himself. His buzz cut and angular features contrasted with his sweet smile and blue eyes. The two clicked when Smith revealed that she had sent a fan letter to the author of Fight Club, Chuck Palahniuk, and had received a written response. Michael didn’t believe her until Smith brought the letter to work, dusty and charred by a house fire Smith had started when she was 15. In 2005, Smith and Michael rented a one-bedroom apartment in an old building downtown. They also did drugs together, shoplifting to subsidise their lifestyle, which Smith described as a “romanticised junkiedom”. Through their network of white suburban addicts, Michael and Smith became hooked on expensive black tar heroin shipped in by a drug cartel that they referred to as “the Mexicans”. Despite their addictions, Smith and Michael maintained a stable, domestic existence. They wrote stories, paid their bills and owned two cats. Later that year, Smith and Michael were both admitted to the University of Tennessee. This was Smith’s cue to get sober, but treatments for substance-use disorders and the torturous symptoms of withdrawal were limited. Relatively few medications were approved, and although behavioural and community-based treatments existed, when Smith, 23, tried to return to rehab, her stepfather’s insurance company rebuffed her. The couple attended meetings at Narcotics Anonymous (NA), a 12-step programme, where they were told that recovery was only possible with total abstinence and strict adherence to a set of rules. To them, it seemed as if they were being made to feel helpless in the grip of their addictions, which were thought of as a lifelong disease. The concept, pervasive in treatment, that addiction is a disease, emphasises the power of compulsions to overwhelm the individual. The problem, Smith told me, was that no one asked or cared about what her desires ",
+          "source": "guardian",
+          "extracted_at": "2025-09-06T11:53:50.106492",
+          "word_count": 698,
+          "category": "general",
+          "ai_analysis": {
+            "headline": "Analysis failed",
+            "summary": "Could not analyze content",
+            "key_topics": [],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": []
+          },
+          "summary": "Could not analyze content",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.theguardian.com/lifeandstyle/2025/sep/06/what-links-a-us-hare-a-fat-free-diet-and-the-peasants-revolt-the-saturday-quiz",
+          "title": "What links a US hare, a fat-free diet and the Peasants’ Revolt? The Saturday quiz",
+          "content": "1What is the UK’s only (mainly) German-language No 1 single?2What three verdicts are available in Scottish criminal trials?3Which 70s film had the tagline “Hell, upside down”?4How long is a chiliad?5Which Byzantine empress was a bear keeper’s daughter?6Steel Dragon 2000 in Kuwana, Japan, is the world’s longest what?7Which big cat’s name come from Quechuan?8Which lawn game was a medal sport at the 1900 Olympics?What links:9American hare; embodiment of winter; Stuart executions; fat-free diet; Peasants’ Revolt?10Edward Jenner; Louis Pasteur; Jonas Salk; Sarah Gilbert?11Dome of Discovery; Skylon; Shot Tower; Telecinema; 1851 Centenary Pavilion?12Red Hot Pop; Now Get Out of That; Yellow Pearl; Whole Lotta Love?13Josiah Amberley; Mr Melas; Jonas Oldacre; Neville St Clair; Godfrey Staunton?14Andreanof; Fox; Four Mountains; Near; Rat (but not Commander)?15Zimbabwean swimmer; German fencer; Belgian sailor? 1Falco’s Rock Me Amadeus.2Guilty, not guilty and not proven.3The Poseidon Adventure.41,000 years.5Theodora (sixth century).6Rollercoaster (2,479m).7Puma.8Croquet.9Jacks: jackrabbit; Jack Frost; carried out by Jack Ketch; Jack Sprat; one of the leaders was Jack Straw.10Vaccine developers: smallpox; various; polio; Covid-19.11Venues/features of the Festival of Britain (South Bank exhibition).12Top of the Pops theme tunes.13Title characters in Sherlock Holmes stories: Retired Colourman; Greek Interpreter; Norwood Builder; Man with the Twisted Lip; Missing Three-Quarter.14Aleutian Island groups that are part of Alaska (Commander group is Russian).15Recent IOC presidents: Kirsty Coventry; Thomas Bach; Jacques Rogge.",
+          "source": "guardian",
+          "extracted_at": "2025-09-06T11:53:50.709658",
+          "word_count": 212,
+          "category": "general",
+          "ai_analysis": {
+            "headline": "Analysis failed",
+            "summary": "Could not analyze content",
+            "key_topics": [],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": []
+          },
+          "summary": "Could not analyze content",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.theguardian.com/business/2025/sep/04/trump-bureau-labor-statistics-chief",
+          "title": "Why Trump’s firing of the US jobs chief has economists worried",
+          "content": "As it has for more than a hundred years, the Bureau of Labor Statistics (BLS) will release its latest monthly jobs report on Friday. But the routine monthly update on the health of the US jobs market has been overshadowed byDonald Trump’sfiring of the agency’s commissioner, Erika McEntarfer, hours after July’s statistics were released last month. The BLS’s data is parsed by Wall Street,Federal Reserveofficials and company bosses across the US. It is also widely watched – and admired – internationally as a barometer of theUS economy. Both liberal and conservative economists have criticizedTrump’s nominated replacementat the BLS and have raised concerns over what will happen to the agency after the dramatic shake-up. Here’s what we know about what’s happening to the bureau. The bureau reports key economic statistics through surveys of employers and prices. Every month, it releases data on the labor market, including the current unemployment rate, and the consumer price index (CPI), which measures the cost of a basket of goods and services. This data is an important monthly snapshot of theUS economyand how it changes over time. Last month, the bureau announced the US had added just 73,000 jobs in July – far lower than expected – and madebig revisionsto previously released stats on the labor market in May and June. The number of jobs added to the economy across those two months was dramatically cut by more than 250,000. Trump, who spent months boasting about the strength of the economy amid fears about the impact of his trade wars, was furious. “Today’s Job Numbers were RIGGED in order to make the Republicans, and ME, look bad,” he declared on social media. Hours after the numbers were released, Trump announced he was firing McEntarfer and that she would “be replaced with someone much more competent and qualified”.",
+          "source": "guardian",
+          "extracted_at": "2025-09-06T11:53:51.050010",
+          "word_count": 301,
+          "category": "business",
+          "ai_analysis": {
+            "headline": "Analysis failed",
+            "summary": "Could not analyze content",
+            "key_topics": [],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": []
+          },
+          "summary": "Could not analyze content",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.theguardian.com/business/2025/sep/06/phone-retailers-lock-doors-tackle-rising-thefts",
+          "title": "UK phone retailers lock shop doors while trading to tackle rising thefts",
+          "content": "Mobile phone retailers are locking their doors during trading hours and considering using “kill switches” to disable stolen devices, as incidents of theft increase more than ninefold in some high streets due to organised crime. VodafoneThree, which operates the largest retail network with 650 stores across the UK, has experienced a 967% increase in theft incidents in the first half of this year compared with the same period in 2024. “In recent months, the telecoms sector has seen an alarming surge in aggressive robberies and attempted robberies in stores, particularly across London and the south-east of England,” said a spokesperson for the company. “VodafoneThree has seen a nine-times increase in these types of incidents.” In response, the company has introduced measures including a locked door policy in some stores, which requires security guards to open the store’s doors to customers during trading hours, rather than them remaining open at all times. “This is a disappointing, but necessary step,” the spokesperson said. Thenewly formed mobile phone company, which employs 4,300 staff at its stores, defines an incident as a robbery, or attempted robbery, by groups of two or more masked individuals who enter a store and threaten staff to gain access to stock cages to steal devices. Retailers have repeatedlyraised concernsover increased levels of shoplifting in recent years. Virgin Media O2, which has 305 stores with about 2,600 employees, has seen more than double the number of robberies and attempted robberies in the first half of this year compared with all of 2024. The company, which is undertaking its biggest ever investment in boosting security at its stores, said the number of attempted robberies had at least doubled annually for the past three years, albeit from a low base in 2022. The investment in new security measures includes increasing the number of security guards, a locked door policy in crime hotspots, installing new panic alarms and enhancing security monitoring systems.",
+          "source": "guardian",
+          "extracted_at": "2025-09-06T11:53:51.092204",
+          "word_count": 319,
+          "category": "business",
+          "ai_analysis": {
+            "headline": "Analysis failed",
+            "summary": "Could not analyze content",
+            "key_topics": [],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": []
+          },
+          "summary": "Could not analyze content",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.theguardian.com/world/2025/sep/06/japans-second-in-line-to-emperor-throne-comes-of-age-amid-succession-debate",
+          "title": "Japan’s second in line to emperor’s throne comes of age amid succession debate",
+          "content": "Japan has heralded the coming of age of Prince Hisahito with an elaborate ceremony at the Imperial Palace, wherea succession crisis is brewing. The nephew of Emperor Naruhito, Hisahito received a black silk and lacquer crown at Saturday’s ceremony in Tokyo, which marks the beginning of his royal adult life. “Thank you very much for bestowing the crown today at the coming-of-age ceremony,” Hisahito said. “I will fulfil my duties, being aware of my responsibilities as an adult member of the imperial family.” Although the emperor has a daughter, Princess Aiko, the 23-year-old has been sidelined by the royal family’s male-only succession rules. “As a young member of the imperial family, I am determined to fulfil my role,” Hisahito said in March. Second in line to become emperor after his father, the 19-year-old appeared at the Tokyo palace to pay his respects to gods and ancestors. Although tradition dictates only a man can carry on the imperial line – which goes back 2,600 years according to legend – opinion polls have shown high public support for a woman taking the throne. Japan has debated the royal succession for decades, with a key government panel in 2005 recommending that it pass to the oldest child regardless of their sex.",
+          "source": "guardian",
+          "extracted_at": "2025-09-06T11:53:51.351042",
+          "word_count": 208,
+          "category": "world",
+          "ai_analysis": {
+            "headline": "Analysis failed",
+            "summary": "Could not analyze content",
+            "key_topics": [],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": []
+          },
+          "summary": "Could not analyze content",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        }
+      ],
+      "site_summary": {
+        "total_articles": 10,
+        "sources_covered": 1,
+        "source_distribution": {
+          "guardian": 10
+        },
+        "category_distribution": {
+          "general": 5,
+          "technology": 1,
+          "world": 2,
+          "business": 2
+        },
+        "top_topics": [],
+        "top_entities": [],
+        "sentiment_analysis": {
+          "positive": 0,
+          "negative": 0,
+          "neutral": 10
+        },
+        "urgency_analysis": {
+          "high": 0,
+          "medium": 10,
+          "low": 0
+        },
+        "avg_word_count": 394.3
+      }
+    }
+  },
+  "cross_site_analysis": {
+    "total_articles": 19,
+    "sources_covered": 3,
+    "source_distribution": {
+      "bbc": 5,
+      "reuters": 4,
+      "guardian": 10
+    },
+    "category_distribution": {
+      "general": 10,
+      "business": 4,
+      "sports": 1,
+      "world": 3,
+      "technology": 1
+    },
+    "top_topics": [],
+    "top_entities": [],
+    "sentiment_analysis": {
+      "positive": 0,
+      "negative": 0,
+      "neutral": 19
+    },
+    "urgency_analysis": {
+      "high": 0,
+      "medium": 19,
+      "low": 0
+    },
+    "avg_word_count": 413.0
+  },
+  "all_articles": [
+    {
+      "url": "https://www.bbc.com/news/articles/czxwl15w2qko",
+      "title": "Putin rejects Western security in Ukraine, warning troops would be target",
+      "content": "Russian President Vladimir Putin has rejected Western proposals for a \"reassurance force\" in Ukraine the day after any ceasefire comes into place, following a Paris summit aimed at finalising plans for security guarantees.French President Emmanuel Macron said 26 of Ukraine's allies had formally committed to deploying troops \"by land, sea or air\" to help provide security the moment fighting was brought to a halt.He did not detail any of the countries involved.Putin sought to quash the allies' initiative, with a warning that any troops deployed to Ukraine would be \"legitimate targets\", especially if they appeared now, even though there are no plans for an immediate deployment. There seems little hope of a ceasefire for now, after last month's summit in Alaska between Putin and US President Donald Trump briefly raised hopes of a meeting with Ukraine's Volodymyr Zelensky and a potential peace deal.Putin said on Friday he was ready for contact with the Ukrainian leader \"but I do not see much point. Why? Because it is nearly impossible to reach agreement with the Ukrainian side on key issues\".Trump then posted on social media that it \"looks like we've lost India and Russia to deepest, darkest China\", above an image of the three countries' leaders at a summit in Tianjin on Tuesday.Putin's spokesman, Dmitry Peskov, praised Trump's \"very constructive efforts\" in finding a solution, but attacked \"the outrageous efforts of European countries to provoke continuation of the war\".Since the Alaska meeting, the \"Coalition of the Willing\" - led by the UK and France - has been working intensively on providing Kyiv with guarantees if an agreement is reached. These would involve strengthening Ukraine's military as well as providing a \"reassurance force\" to patrol any deal.Macron stressed any troops would be deployed to prevent \"any new major aggression\" and not at the front line. The force \"does not have the will or the objective of waging war against Russia\", he said.Zelensky described the decisions taken at Thursday's Paris meeting as the first concrete step and said on Friday that thousands of foreign troops would be deployed, although it was premature to talk about it.The US has not given details of its involvement. The French president said that would be finalised in the coming days.Trump recently indicated that US backing could \"probably\" come in the form of air support, and although he made no comment after the Paris summit,Zelensky said he had spoken to the US leaderabout \"maximum protection for Ukraine's skies\".Trump said he was \"having a very good dialogue\" with Putin and planned to speak to him in the near future. Putin confirmed on Friday that he had \"an open dialogue\" with the American president. Kyiv believes a ceasefire should be agreed in Ukraine before any attempt at securing a broader peace deal, although Russia disagrees.Answering questions at an economic forum in Vladivostok in Russia's far east, Putin argued that \"if decisions are reached that will lead... to long-term peace, then I simply don't see the point in [foreign troops'] presence [in Ukraine]\". He added that Russia would comply with any decisions leading to long-term peace \"in full\".Ukraine and its Western allies are unlikely to find his words convincing.Putin also maintained he was ready to host a summit with Ukraine in Moscow, and offered to provide security.When the BBC's Steve Rosenberg suggested to Putin's spokesman that the proposal indicated that Russia was more interested in Ukraine's capitulation than a peace deal, Peskov answered: \"Not at all, not at all. He's invited to Moscow to talk, not to capitulate.\"Zelensky has already ridiculed Moscow's idea as proof that Putin is not serious. Several neutral capital cities have been suggested instead, but Putin has complained of \"excessive demands\".\"We support any format, bilateral meeting, trilateral meeting, I believe that Russia does everything to defer it,\" Zelensky said.Western leaders also believe that Russia",
+      "source": "bbc",
+      "extracted_at": "2025-09-06T11:53:33.369683",
+      "word_count": 1113,
+      "category": "general",
+      "ai_analysis": {
+        "headline": "Analysis failed",
+        "summary": "Could not analyze content",
+        "key_topics": [],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": []
+      },
+      "summary": "Could not analyze content",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.bbc.com/news/articles/c3gjyl7xvymo",
+      "title": "The music-loving duchess who became a primary school teacher in Hull",
+      "content": "The Duchess of Kent, whohas died at the age of 92, carried out her royal duties with the minimum of fuss.She was best known to most of the public as the elegant woman who presented the trophies at Wimbledon each year, once famously having to comfort a distraught losing finalist.She became the first member of the Royal Family to convert to Catholicism since the Act of Settlement in 1701 - but that was not, perhaps, her most surprising decision.Recognising that her twin passions were music and children, she quietly withdrew from royal life and took a job as a music teacher at a primary school in Kingston upon Hull.She even stopped using the title Her Royal Highness. In the staff room she was simply \"Kath\", and to the children \"Mrs Kent\". Katharine Lucy Mary Worsley was born in Yorkshire in 1933. Home was Hovingham Hall, a grand manor house that had been in the family for centuries.She was not royal, but the Worsleys were wealthy. Her grandfather, John Brunner, had founded the paint and chemical company that evolved into ICI. With her brothers sent away to boarding school, Katharine's childhood was a lonely one. During World War Two, her mother and elderly governess were frequently her only companions.She took refuge in the hills and moorlands of Yorkshire; the photographer Cecil Beaton, a regular visitor, described her as \"the perfect outdoor girl\". At the age of 10, she was allowed to go to school - first St Margaret's in York and, later, Runton Hill in Norfolk.Runton Hill was a bleak establishment, but Katharine was introduced to music, her lifelong passion. She learned to play the piano and violin, and - gifted with a beautiful voice - took singing lessons.On leaving, she failed to gain a place at the Royal Academy of Music, and instead went to Miss Hubler's Finishing School in Oxford. Despite her lack of qualifications, her parents found her employment at an exclusive kindergarten - but their real focus remained finding her a husband.As a beautiful, wealthy debutante, Katharine was introduced to many of the most eligible young men of the 1950s - and she met Prince Edward, Duke of Kent, a grandson of George V.At the time of his birth, Prince Edward had been sixth in line to the throne - close enough to make it legally necessary for the home secretary to attend the birth, to verify any future claim to the monarchy.Prince Edward was fresh out of Sandhurst and serving as an army officer at Catterick, not far from her family home - but his mother, Princess Marina, was said to have disapproved of their relationship. She may have been rich, but Katharine was still a commoner. The duke was sent to Germany to cool his ardour, but the imposed distance failed to quench the flame.Katharine and a friend went on a greyhound bus trip to Mexico. The journey took several months, but - on reaching their final destination - she found a bunch of flowers waiting for her.The card that came with it said \"E\". The couple announced their engagement in March 1961, and married a month later. To add insult to family injury, they decided not to use Westminster Abbey or St Paul's Cathedral for the ceremony. Instead, friends and family were invited to York Minster - a venue that had last hosted a royal marriage in 1328.The newspapers couldn't get enough of the newest member of the Royal Family, and Katharine did not disappoint.On the eve of the wedding, she was photographed wearing the most fashionable garment of the 1960s: the miniskirt. And the wedding itself was a glittering affair, with Noel Coward and Douglas Fairbanks Jr adding Hollywood sparkle and Queen Elizabeth II leading a procession of the royal families of Europe.At the reception, Prince Juan Carlos of Spain and Princess Sophia of Greece found themselves seated next to each other. One slow foxtrot later, they were on course to become King and Queen of Spain.",
+      "source": "bbc",
+      "extracted_at": "2025-09-06T11:53:33.459380",
+      "word_count": 664,
+      "category": "general",
+      "ai_analysis": {
+        "headline": "Analysis failed",
+        "summary": "Could not analyze content",
+        "key_topics": [],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": []
+      },
+      "summary": "Could not analyze content",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.bbc.com/news/articles/c4g6wnzqgn2o",
+      "title": "Lack of charging facilities a 'barrier' for electric lorries",
+      "content": "Sitting in the cab of an electric lorry for the first time, I am struck by the silence.The hum of the electric motor is imperceptible, and it is only at speed that the sound of the rolling wheels on the road breaks through.Liam Ely is driving. He's been with his firm, Welch's Transport, for four years. This Renault e-Tech T is his primary workspace – one of the UK's first electric heavy goods vehicles (eHGVs).The firm has three in a fleet of 70 otherwise diesel lorries. Based in Duxford, Cambridgeshire, Welch operates across the UK.Of the driving experience you get from an eHGV, Liam tells me he enjoys appreciates the \"instant torque\" helping him to pull away at junctions.He also describes a \"very smooth uptake of power\". That's how it feels for me in the passenger seat.This truck is as powerful as its diesel cousins, but the range is much more limited. Hauling a full load, these cabs can go as far as 200 miles (320km) on one charge, while the range of a diesel truck could be as much as 1,500 miles.So Welch limits its three eHGVs to regional excursions within about two hours of the main depot - a radius of 160km.Within that range, the mileage cost is cheaper than diesel - although it's complicated when taking account other factors, such as higher capital costs, lower maintenance costs and the unclear impact of depreciation.Liam highlights the operational challenges that being limited to 160km brings. \"The range is the main thing – trying to plan that into your routes. It brings in differences for planning operations, as well as for me as the driver.\" But then it's cleaner. There are no tailpipe emissions, and electric lorries also draw their power increasingly from renewable sources of energy.Last year, renewable energy accounted for50.8% of electricity generationin the UK, the first time it had exceeded half. And the figure globally in 2024 was 40%,according to one study.The environmental aspect of eHGVs appeals to some operators, and especially their customers.Liam's assignment when I joined him was to collect samples and equipment from the British Antarctic Survey's (BAS's) research ship Sir David Attenborough, which was docked at the Port of Harwich in Essex. And then deliver them to the BAS warehouse near Cambridge.BAS, the UK government organisation for polar research, is working towards a target of net zero by 2040. So it says that the collaboration with Welch and its electric haulage is \"key to achieving that goal\". Road freight is an essential part of the supply chain, essentially everywhere in the world. And every year millions of lorries cross borders, many of them on long-haul routes.So why not use eHGVs which just stop and recharge as necessary? After 200 miles drivers are likely to need a break in any case. There are two big obstacles.Firstly, specialist public charging facilities for eHGVs are currently few and far between; not just in the UK, but across Europe, and in much of the world.Presently there are just two that are said to be operational in the UK,although many more are planned.Meanwhile, there are now 1,100 public charging points for eHGVs across western Europe, including the UK, according to one study, which said that\"expansion is essential\".The other big issue is that the price of public charging for eHGVs is currently high. At the time of writing, Welch's Transport was paying 17 pence per kilowatt hour (KWh) to charge at its base. This compares with 79 pence per KWh, the price offered by one of the public charging sites.\"The main barrier to operating our eHGV fleet more nationally is infrastructure,\" says Welch's managing director Chris Welch, the great grandson of the founder.\"There are very few HGV accessible public charging points. Add to that the pricing points of said infrastructure, it's a very hard equation to crack.\"All this means eHGVs struggle to compete on the vehicle sales market, especially amongst long-haul operators. The capital cost, for a vehicle alone, is two or three times more th",
+      "source": "bbc",
+      "extracted_at": "2025-09-06T11:53:34.150812",
+      "word_count": 979,
+      "category": "general",
+      "ai_analysis": {
+        "headline": "Analysis failed",
+        "summary": "Could not analyze content",
+        "key_topics": [],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": []
+      },
+      "summary": "Could not analyze content",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.bbc.com/news/articles/c1jzl1lw4y1o",
+      "title": "Jaguar Land Rover staff to stay at home in cyber attack fallout",
+      "content": "Jaguar Land Rover (JLR) has instructed factory staff to stay at home until at least Tuesday as the company continues to grapple with the fallout from a cyber attack.The attack at the weekend forced the company to take vital IT systems offline, which has affected car sales and production.Production remains halted at car factories in Halewood on Merseyside and Solihull in the West Midlands, as well as at its engine manufacturing centre in Wolverhampton.The situation remains under review and output could remain suspended for longer. Car sales have also been heavily disrupted, although the BBC understands some transactions have been able to take place.JLR, which is owned by India's Tata Motors, shut down its systems on Sunday in order to limit potential damage from the cyber attack.It is now working to restore them in a controlled manner, but this is understood to be a highly complex process. It is also introducing work-arounds for systems that remain offline.The attack occurred at what is traditionally a popular time for consumers to take delivery of a new vehicle. The latest batch of new registration plates became available on 1 September.The disruption extends well beyond JLR's own production lines, with its network of parts suppliers also forced to restrict their operations. Some have complained of a lack of transparency from the company.Some repair garages have also warned that existing Jaguar or Land Rover owners may face delays if their cars need new parts.James Wallis of Nyewood Express, an independent garage in West Sussex that repairs and services Land Rovers, told the BBC's Today programme that he \"can't look up what I need to repair cars\".\"Essentially the parts list is a giant database of items that relates to every single car,\" he said. \"And if I can't find the parts, I can't buy them. I can't fix the car.\"He added: \"If you need parts which come from just one source and you can't find them, you can't order them. The job stops. You cannot repair the car. The car sits idle, and the poor old customer has to wait.\"Land Rover dealers and repair specialists across the world are affected. Alan Howard, a Londoner who runs a Land Rover parts specialist in Tasmania, Australia, said he has \"no idea\" when the disruption will end.\"Even though I'm an independent here all the way down in Tasmania, I use exactly the same software as a Land Rover dealer in London,\" he told the BBC's World Business Report. \"Monday morning we [came] in and the system is down.\"There are some third-party sellers, Mr Howard said, but many of them only sell older parts.\"We just can't get access to the parts programme,\" he said. \"We have to use a bit of ingenuity.\" On Wednesday a hacker group which was also responsible for a highly damaging attack on Marks and Spencer earlier in the yearsaid it had infiltrated JLR's systems.The group of young English-speaking hackers – who are thought to be teens calling themselves \"Scattered Lapsus$ Hunters\" – told the BBC how they allegedly accessed the car maker but have not revealed if they successfully stole private data from JLR or installed malicious software onto the company's network.The group posted two images, which showed apparent internal instructions for troubleshooting a car charging issue and internal computer logs.A security expert said those screenshots suggested the group had access to information they should not have.JLR says it is investigating the hack, but there is no evidence at this stage any customer data has been stolen.In 2023, as part of an effort to \"accelerate digital transformation across its business\", JLR signed a five-year, £800m deal with corporate stablemate Tata Consultancy Services to provide cybersecurity and a range of other IT services.The halt in production is a fresh blow to the firm which recently revealed a slump in profits attributed to an increase in costs caused by US tariffs.",
+      "source": "bbc",
+      "extracted_at": "2025-09-06T11:53:34.824027",
+      "word_count": 644,
+      "category": "general",
+      "ai_analysis": {
+        "headline": "Analysis failed",
+        "summary": "Could not analyze content",
+        "key_topics": [],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": []
+      },
+      "summary": "Could not analyze content",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.bbc.com/news/articles/c5yk810pgkko",
+      "title": "Mark Zuckerberg - no, not that one - sues Facebook for account shutdowns",
+      "content": "A US lawyer with the same name as Facebook founder Mark Zuckerberg is suing the social media platform, arguing it keeps suspending his account while falsely accusing him of \"impersonating a celebrity\".Mark S Zuckerberg says his account has been disabled five times over the past eight years, and it has cost him thousands of dollars in lost business.The Indiana bankruptcy attorney's lawsuit states that he has been practising law for 38 years - ever since Mark E Zuckerberg, now one of the richest men in the world, was a toddler.Meta said it had reinstated the lawyer's account and was taking steps to prevent the mistake recurring. \"It's not funny,\" Mr Zuckerbergtold WTHR-TVin Indianapolis, Indiana. \"Not when they take my money.\"The lawsuit, filed in Marion Superior Court, argues that Facebook parent company Meta is in breach of contract because he paid $11,000 (£8,200) for advertising that was improperly taken down.\"It's like buying a billboard on the side of the highway, paying the people for the billboard and then they come and put a giant blanket over it and you don't get the benefit of what you paid for,\" he told WTHR. Emails with Facebook that Mr Zuckerberg shared with local media indicate the company had accused him of not using his \"authentic name\".He said that he has submitted his photo ID, his credit cards, and multiple images of his face in order to prove his identity.\"I'm Mark Steven. And he's Mark Elliot,\" Mr Zuckerberg told WTHR.His account was shut down in May, and only restored after his lawsuit was filed.In a statement, the company said it had \"reinstated Mark Zuckerberg's account, after finding it had been disabled in error\".\"We appreciate Mr Zuckerberg's continued patience on this issue and are working to try and prevent this from happening in the future.\"Mr Zuckerberg, who specialises in bankruptcy law, starteda websiteto track mix-ups over his name, including the time he was inadvertently sued by the state of Washington for abuse.",
+      "source": "bbc",
+      "extracted_at": "2025-09-06T11:53:34.895794",
+      "word_count": 326,
+      "category": "general",
+      "ai_analysis": {
+        "headline": "Analysis failed",
+        "summary": "Could not analyze content",
+        "key_topics": [],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": []
+      },
+      "summary": "Could not analyze content",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.reuters.com/business/feds-goolsbee-says-hes-undecided-sept-rate-cut-defends-fed-independence-2025-09-05/",
+      "title": "Fed's Goolsbee says he's undecided on Sept rate cut, defends Fed independence",
+      "content": "Sept 5 (Reuters) - Federal Reserve Bank of Chicago President Austan Goolsbee, speaking Friday after data showed further job-market weakening, said he is still undecided whether September is the right timing for an interest rate cut, while also defending the need to keep the U.S. central bank insulated from short-term political pressure.",
+      "source": "reuters",
+      "extracted_at": "2025-09-06T11:53:42.089056",
+      "word_count": 52,
+      "category": "business",
+      "ai_analysis": {
+        "headline": "Analysis failed",
+        "summary": "Could not analyze content",
+        "key_topics": [],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": []
+      },
+      "summary": "Could not analyze content",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.reuters.com/sports/tennis/sinner-downs-auger-aliassime-blockbuster-us-open-final-with-alcaraz-2025-09-06/",
+      "title": "Sinner downs Auger-Aliassime for blockbuster US Open final with Alcaraz",
+      "content": "NEW YORK, Sept 5 (Reuters) - Defending champion Jannik Sinner battled past 25th seed Felix Auger-Aliassime 6-1 3-6 6-3 6-4 in the U.S. Open semi-finals on Friday to set up a blockbuster title clash with Carlos Alcaraz and renew one of the sport's most compelling rivalries.",
+      "source": "reuters",
+      "extracted_at": "2025-09-06T11:53:42.310816",
+      "word_count": 46,
+      "category": "sports",
+      "ai_analysis": {
+        "headline": "Analysis failed",
+        "summary": "Could not analyze content",
+        "key_topics": [],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": []
+      },
+      "summary": "Could not analyze content",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.reuters.com/business/autos-transportation/inside-teslas-1-trillion-pay-proposal-ceo-elon-musk-2025-09-05/",
+      "title": "Inside Tesla's $1 trillion pay proposal for CEO Elon Musk",
+      "content": "Sept 5 (Reuters) - Tesla(TSLA.O), opens new taboutlined a$1 trillioncompensation plan for CEO Elon Musk on Friday, which pays out if he is able to grow the EV company's market capitalization from about $1.1 trillion to $8.5 trillion and to hit several operational targets.",
+      "source": "reuters",
+      "extracted_at": "2025-09-06T11:53:43.449320",
+      "word_count": 44,
+      "category": "business",
+      "ai_analysis": {
+        "headline": "Analysis failed",
+        "summary": "Could not analyze content",
+        "key_topics": [],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": []
+      },
+      "summary": "Could not analyze content",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.reuters.com/world/india/gold-nears-record-3600oz-level-weak-us-jobs-data-fuels-rate-cut-bets-2025-09-05/",
+      "title": "Gold nears record $3,600/oz level as weak US jobs data fuels rate-cut bets",
+      "content": "Sept 5 (Reuters) - Gold's powerful rally took on fresh legs on Friday, with prices just cents away from $3,600 per ounce, as weak U.S. jobs data further raised expectations for bullion-supportive Federal Reserve rate cuts.",
+      "source": "reuters",
+      "extracted_at": "2025-09-06T11:53:42.851667",
+      "word_count": 36,
+      "category": "world",
+      "ai_analysis": {
+        "headline": "Analysis failed",
+        "summary": "Could not analyze content",
+        "key_topics": [],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": []
+      },
+      "summary": "Could not analyze content",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.theguardian.com/tech-consulting-impacts/2025/jun/30/women-in-tech-how-role-models-at-ey-empower-success",
+      "title": "‘We have lots of opportunities’: how women working in tech are empowered by role models at EY",
+      "content": "When Julie McGourty was speaking at a tech conference recently she noticed something different about the room. “It was very nice to look out at the audience and see that the vast majority of them were female,” says the EY director, cybersecurity. “That’s something I’ve never seen at any conference I’ve been to in the last 20 years – when the audiences were always mostly male – so it was really inspiring to see that shift.” EY is leading that shift, thanks to its strategic focus on empowering women in their careers. McGourty’s been in cyber for 20 years and at previous companies she was often the only woman in a team, but this isn’t the case at EY, where women are “very much empowered”, as shown by the large number of female partners it holds. EY cybersecurity partner, Shriparna Ghosh, agrees. Although women can still be under-represented in the cybersecurity field, she says her experience at EY “has been nothing short of extraordinary”, because she’s worked alongside “so many experienced female cyber leaders”. McGourty says the “variety” of her work is her favourite aspect of it. She loves it because “no two days are the same”. She works with clients across all different sectors, from government and utilities, through to big high street retailers and supermarkets. “You can see the difference that our work makes out there,” she says, “and that’s so interesting and fulfilling.” At the start of her career, she wondered if IT was “really just sitting in front of a screen all day and interacting with technology”, but her role actually means she interacts with people as much as technology and there are many other positions in cybersecurity that are “very, very people oriented”, she says. “People would be surprised by the amount of time I spend in my week travelling around the UK to visit clients,” she says. She holds workshops and discussions with people right up to chief executive level, educating them about cybersecurity. “It’s a part of the role that I really do enjoy.” EY partner Kanika Seth agrees cybersecurity is evolving and soft skills are becoming more in-demand: “Cyber isn’t just about technology – it’s also about people,” she says. “There’s a common belief that you need to be highly technical to succeed in cybersecurity. But human and social aspects of cybersecurity are key in preventing and mitigating threats. A deep understanding of the business you’re protecting is also a crucial part of cybersecurity.” McGourty says she relishes the “independence and autonomy” she’s given to manage her time and her working week. “I think this is why people here are so energised and why we enjoy the culture,” she adds. “EY wants to find good people and make sure they stay.”",
+      "source": "guardian",
+      "extracted_at": "2025-09-06T11:53:49.467776",
+      "word_count": 459,
+      "category": "general",
+      "ai_analysis": {
+        "headline": "Analysis failed",
+        "summary": "Could not analyze content",
+        "key_topics": [],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": []
+      },
+      "summary": "Could not analyze content",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.theguardian.com/commentisfree/2025/sep/04/keir-starmer-angela-rayner-public-deputy-prime-minister",
+      "title": "Keir Starmer may be the judge of Angela Rayner’s fate – but the public is the jury",
+      "content": "It didn’t take them long to find her. Spray-painted on the wall outside Angela Rayner’s new flat in Hove, East Sussex, in purple, red and yellow, thegraffiti variously read“Tax evader Rayner” and “Bitch”. Politics comes scarily close to home these days, and that in turn makes politicians much more wary than they used to be of revealing anything about their home lives. Keir Starmer’s old house wassubjected to an alleged arson attack, the man whoultimately murderedthe Tory MP David Amess had previously staked outMichael Gove’s family home, and three years ago a man was jailed for telling Rayner that he knew where she lived so she had better “watch your back and your kids”. That’s not an excuse for how the deputy prime minister may have reacted when journalists started sniffing around her new post-divorce life by the sea, leading topictures of the Hove flatand her children’s family home in Ashton-under-Lyne appearing in the papers, and ultimately to her having to lift a court order protecting the privacy of her disabled son in order to explain exactly how she ended up apparently underpaying £40,000 in stamp duty on the new flat. Politicians must be accountable,as Rayner herself acknowledged, which remains true even if accountability means getting photographed drinking wine on the beach in your Dryrobe by an amused Daily Mail reader, journalists figuring out that you now live there, followed by the excruciating public unravelling of custody arrangements and post-divorce provision for a child with profound special needs. But a little accountability is long overdue, too, for all those who have remorselessly ratcheted up the temperature in British politics to the point of someone scrawling “Bitch” on the deputy prime minister’s home. All that said, a Labour housing secretary who has famously advocated for higher taxes getting her own taxes wrong – even if it was by mistake, as she claims, after faithfully following legal advice that has since been contradicted by a specialist tax lawyer – weeks before a likely tax-raising budget looks objectively terrible, and more so given it’s only months since the junior housing ministerRushanara Ali quitafter she allegedly evicted tenants from her rental property and then hiked the rent. If a forthcoming investigation by the ministerial ethics watchdog finds Rayner deliberately avoided any form of tax – for some are already questioning theinheritance tax implicationsof the family trust created to look after a compensation payout for her disabled son, to which she sold her stake in the family home before using the proceeds to buy in Hove – then she will simply have to go. But if the verdict is anything less cut and dried than vindication or damnation, then her future will depend in large part on how Downing Street thinks the nation feels not just about taxes or integrity in public life, or difficult personal lives, but about Rayner herself. And that’s not a simple question. Her famouslytough and scrappy startin life means she evokes both outrageous snobbery in some quarters and admiration for what she’s overcome in others. The Liberal Democrat leader, Ed Davey, strikinglyrefused to call for her resignation, saying his and his wife’s biggest worry was providing for their own disabled son’s care after they have gone, and there will undoubtedly be much sympathy among parents caught in equally sad and complex situations. But some parents will get no further than the words “family trust” before bitterly concluding that her life is nothing like theirs. Some will see a witch-hunt, others a comeuppance. Rayner herself looked distraughtin parliament on Wednesday, sitting pale and mute as the prime minister some had expected her one day to usurprose to her defence. Until very recently, Rayner was viewed as the rising power in the cabinet, with colleagues noting that when she asks for something, she usually gets it. Popular with members, powerfully networked in the union movement and boasting her own elected",
+      "source": "guardian",
+      "extracted_at": "2025-09-06T11:53:49.411268",
+      "word_count": 890,
+      "category": "general",
+      "ai_analysis": {
+        "headline": "Analysis failed",
+        "summary": "Could not analyze content",
+        "key_topics": [],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": []
+      },
+      "summary": "Could not analyze content",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.theguardian.com/us-news/2025/sep/05/ruling-end-protections-haitian-venezuelan-trump",
+      "title": "Judge blocks ending of legal protections for 1m Venezuelans and Haitians in US",
+      "content": "A federal judge on Friday ruled against theTrump administrationfrom ending temporary legal protections that have granted more than 1 million people fromHaitiandVenezuelathe right to live and work in the United States. The ruling by US district judge Edward Chen ofSan Franciscofor the plaintiffs means that 600,000 Venezuelans whose temporary protections expired in April or whose protections were about to expire on 10 September have status to stay and work in the United States. Chen said the actions of the Department of Homeland Security (DHS) secretary, Kristi Noem, in terminating and vacating three extensions granted by the previous administration exceeded her statutory authority and were arbitrary and capricious. The DHS did not immediately respond to an email seeking comment. Friday’s ruling came after an appeals courtblockedDonald Trump’s plans to end protections for 600,000 people from Venezuela who have permission to live and work in the US, saying that plaintiffs were likely to win their claim that the Trump administration’s actions were unlawful. That appellate court ruling on 29 August came after Chen in March ruled that the plaintiffs were likely to prevail on their claim that the administration had overstepped its authority in terminating the protections. Temporary protected status (TPS) is a designation that can be granted by the homeland security secretary to people in the US if conditions in their homelands are deemed unsafe for return due to a natural disaster, political instability or other dangerous conditions. Designations are granted for terms of six, 12 or 18 months, and extensions can be granted as long as conditions remain dire. The status prevents holders from being deported and allows them to work.Soon after taking office, Noem reversed three extensions granted by the previous administration to immigrants from Venezuela and Haiti, prompting the lawsuit. Noem said that conditions in both Haiti and Venezuela had improved and that it was not in the national interest to allow migrants from the countries to stay on for what is a temporary program.Millions of Venezuelans have fled political unrest, mass unemployment and hunger.Venezuelais mired in a prolonged crisis brought on by years of hyperinflation, political corruption, economic mismanagement and an ineffectual government.Haitiwas first designated for TPS in 2010 after a catastrophic magnitude 7.0 earthquake killed and wounded hundreds of thousands of people, and left more than 1 million homeless. Haitians face widespread hunger and gang violence.",
+      "source": "guardian",
+      "extracted_at": "2025-09-06T11:53:49.504989",
+      "word_count": 390,
+      "category": "general",
+      "ai_analysis": {
+        "headline": "Analysis failed",
+        "summary": "Could not analyze content",
+        "key_topics": [],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": []
+      },
+      "summary": "Could not analyze content",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.theguardian.com/science/2025/sep/05/gamechanger-new-research-heart-conditions-conference-madrid",
+      "title": "Drugs, diet and AI: the ‘gamechanger’ new findings on tackling heart conditions",
+      "content": "Doctors, scientists and researchers have shared new findings on ways to tackle heart conditions at the 2025 European Society of Cardiology annual meeting, the world’s largest heart conference. The event in Madridwas attended by 33,000 health professionals from 169 countries. More than 1,100 sessions featured “gamechanger” research, new guidelines and groundbreaking trials. “This year’s ESC congress marks a turning point: cardiology has never been more dynamic, interdisciplinary, and patient-centred,” said Prof Felix Mahfoud, chair of the ESC communications committee. “Never before have we seen such a high number of late-breaking trials from across all fields of cardiology presented and simultaneously published in top journals, informing clinical decision-making and improving patient care.” Here is a roundup of the key takeaways. Doctors in Madridhailed a new pillfor patients with high blood pressure resistant to existing medication as a “gamechanger” and a “triumph of science”. Globally, 1.3 billion people have hypertension and in half of cases, their high blood pressure is uncontrolled or resistant to existing treatments. They face a much higher risk of heart attack, stroke, kidney disease and early death. A new drug – baxdrostat – can significantly lower blood pressure in these people whose levels remain dangerously high despite taking several medicines.",
+      "source": "guardian",
+      "extracted_at": "2025-09-06T11:53:49.797125",
+      "word_count": 202,
+      "category": "technology",
+      "ai_analysis": {
+        "headline": "Analysis failed",
+        "summary": "Could not analyze content",
+        "key_topics": [],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": []
+      },
+      "summary": "Could not analyze content",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.theguardian.com/world/2025/sep/06/israeli-arms-manufacturer-elbit-systems-closes-uk-facility-targeted-by-palestine-action",
+      "title": "Israeli arms manufacturer closes UK facility targeted by Palestine Action",
+      "content": "An Israeli arms manufacturer’s facility in Bristol which was repeatedly targeted byPalestine Actionappears to have closed unexpectedly. The Elbit Systems UK site in the Aztec West business park was the subject of dozens of protests by Palestine Action, including on 1 July, days before the direct action groupwas banned under the Terrorism Act. Elbit has held the lease since 2019 and it was not due to expire until 2029. The protests included blockades using lock-ons, occupying the roof, smashing windows and dousing the site in red paint. Elbit Systems UK is a subsidiary of Elbit Systems, which is Israel’s largest arms producer. Elbit Systems, which had revenues of $6.8bn (£5bn) last year, describes itself as the “backbone” of theIsraelDefense Force’s (IDF’s) drone fleet, which has been used extensively in the assault on Gaza. Its portfolio also includes systems for military aircraft and helicopters, armed remote control boats, land vehicles and for command and control. Elbit Systems UK did not respond to the Guardian’s request for comment about the status of the site. But the property, located within a commercial and industrial park on the outskirts of Bristol where the M5 and M4 meet, was deserted when the Guardian visited this week. There were no staff present aside from a security guard stationed in a vehicle parked outside the premises. The site was previously owned by Somerset Council, which was also targeted by Palestine Action before selling the property last year. The Guardian attempted to contact the current landlords. Fences and barriers had been put up around the site after it was targeted by protesters.",
+      "source": "guardian",
+      "extracted_at": "2025-09-06T11:53:49.849009",
+      "word_count": 264,
+      "category": "world",
+      "ai_analysis": {
+        "headline": "Analysis failed",
+        "summary": "Could not analyze content",
+        "key_topics": [],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": []
+      },
+      "summary": "Could not analyze content",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.theguardian.com/news/2025/sep/04/bank-robber-scholar-knoxville-change-addiction",
+      "title": "From bank robber to scholar: the Knoxville dropout fighting to change how we see addiction",
+      "content": "Kirsten Smith was 16 when a boy from school injected her with morphine, 18 when she and a date Googled how to crush up and inject themselves with oxycodone, and 19 when she first shot up heroin. Living in Knoxville, Tennessee and modelling herself on Pulp Fiction’s freewheeling Mia Wallace, Smith spent her days experimenting with alcohol, cannabis, ecstasy, mushrooms, LSD and benzodiazepines. She read Kurt Vonnegut and the Beats, and wrote poems on an actual typewriter while listening to the Velvet Underground. For Smith, as for thousands of Americans who came of age in the early 2000s, drug use was a seemingly harmless lifestyle choice. That is, until she ran out of money. After Smith dropped out of high school and started regularly using heroin, she was caught stealing credit cards and chequebooks from a boyfriend’s wealthy parents, from a family friend at church and from her grandmother. On probation for two years, and forced by her parents into a month-long stay at an addiction treatment facility, Smith felt, for the first time, ashamed. Returning to school was supposed to be Smith’s lifeline. She went to community college and got a job as a waiter at Charlie’s, a local restaurant chain. Then, in the summer of 2004, she met Brad Renfro, who had starred as a child actor in Hollywood films such as The Client and Sleepers. He introduced her to smoking crack cocaine and the best heroin she had ever known. After three months together, Smith began to wonder whether she would be a junkie for the rest of her life. One day, standing in the living room of Renfro’s downtown boarding house, Smith watched him struggle to find a vein. Blood ran down his arm as he plugged in the dregs of his cocaine supply, a residue shot that Smith called a “low sad point in an addict’s life”. For her, Renfro had crossed a line into the shadowlands of compulsion. It was over between them. (Smith didn’t hear of Renfro again until he died of an overdose in 2008.) While waiting on tables at Charlie’s, Smith met a young man named Michael, who had grown up in the same suburb as her. Michael was quiet and kept mostly to himself. His buzz cut and angular features contrasted with his sweet smile and blue eyes. The two clicked when Smith revealed that she had sent a fan letter to the author of Fight Club, Chuck Palahniuk, and had received a written response. Michael didn’t believe her until Smith brought the letter to work, dusty and charred by a house fire Smith had started when she was 15. In 2005, Smith and Michael rented a one-bedroom apartment in an old building downtown. They also did drugs together, shoplifting to subsidise their lifestyle, which Smith described as a “romanticised junkiedom”. Through their network of white suburban addicts, Michael and Smith became hooked on expensive black tar heroin shipped in by a drug cartel that they referred to as “the Mexicans”. Despite their addictions, Smith and Michael maintained a stable, domestic existence. They wrote stories, paid their bills and owned two cats. Later that year, Smith and Michael were both admitted to the University of Tennessee. This was Smith’s cue to get sober, but treatments for substance-use disorders and the torturous symptoms of withdrawal were limited. Relatively few medications were approved, and although behavioural and community-based treatments existed, when Smith, 23, tried to return to rehab, her stepfather’s insurance company rebuffed her. The couple attended meetings at Narcotics Anonymous (NA), a 12-step programme, where they were told that recovery was only possible with total abstinence and strict adherence to a set of rules. To them, it seemed as if they were being made to feel helpless in the grip of their addictions, which were thought of as a lifelong disease. The concept, pervasive in treatment, that addiction is a disease, emphasises the power of compulsions to overwhelm the individual. The problem, Smith told me, was that no one asked or cared about what her desires ",
+      "source": "guardian",
+      "extracted_at": "2025-09-06T11:53:50.106492",
+      "word_count": 698,
+      "category": "general",
+      "ai_analysis": {
+        "headline": "Analysis failed",
+        "summary": "Could not analyze content",
+        "key_topics": [],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": []
+      },
+      "summary": "Could not analyze content",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.theguardian.com/lifeandstyle/2025/sep/06/what-links-a-us-hare-a-fat-free-diet-and-the-peasants-revolt-the-saturday-quiz",
+      "title": "What links a US hare, a fat-free diet and the Peasants’ Revolt? The Saturday quiz",
+      "content": "1What is the UK’s only (mainly) German-language No 1 single?2What three verdicts are available in Scottish criminal trials?3Which 70s film had the tagline “Hell, upside down”?4How long is a chiliad?5Which Byzantine empress was a bear keeper’s daughter?6Steel Dragon 2000 in Kuwana, Japan, is the world’s longest what?7Which big cat’s name come from Quechuan?8Which lawn game was a medal sport at the 1900 Olympics?What links:9American hare; embodiment of winter; Stuart executions; fat-free diet; Peasants’ Revolt?10Edward Jenner; Louis Pasteur; Jonas Salk; Sarah Gilbert?11Dome of Discovery; Skylon; Shot Tower; Telecinema; 1851 Centenary Pavilion?12Red Hot Pop; Now Get Out of That; Yellow Pearl; Whole Lotta Love?13Josiah Amberley; Mr Melas; Jonas Oldacre; Neville St Clair; Godfrey Staunton?14Andreanof; Fox; Four Mountains; Near; Rat (but not Commander)?15Zimbabwean swimmer; German fencer; Belgian sailor? 1Falco’s Rock Me Amadeus.2Guilty, not guilty and not proven.3The Poseidon Adventure.41,000 years.5Theodora (sixth century).6Rollercoaster (2,479m).7Puma.8Croquet.9Jacks: jackrabbit; Jack Frost; carried out by Jack Ketch; Jack Sprat; one of the leaders was Jack Straw.10Vaccine developers: smallpox; various; polio; Covid-19.11Venues/features of the Festival of Britain (South Bank exhibition).12Top of the Pops theme tunes.13Title characters in Sherlock Holmes stories: Retired Colourman; Greek Interpreter; Norwood Builder; Man with the Twisted Lip; Missing Three-Quarter.14Aleutian Island groups that are part of Alaska (Commander group is Russian).15Recent IOC presidents: Kirsty Coventry; Thomas Bach; Jacques Rogge.",
+      "source": "guardian",
+      "extracted_at": "2025-09-06T11:53:50.709658",
+      "word_count": 212,
+      "category": "general",
+      "ai_analysis": {
+        "headline": "Analysis failed",
+        "summary": "Could not analyze content",
+        "key_topics": [],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": []
+      },
+      "summary": "Could not analyze content",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.theguardian.com/business/2025/sep/04/trump-bureau-labor-statistics-chief",
+      "title": "Why Trump’s firing of the US jobs chief has economists worried",
+      "content": "As it has for more than a hundred years, the Bureau of Labor Statistics (BLS) will release its latest monthly jobs report on Friday. But the routine monthly update on the health of the US jobs market has been overshadowed byDonald Trump’sfiring of the agency’s commissioner, Erika McEntarfer, hours after July’s statistics were released last month. The BLS’s data is parsed by Wall Street,Federal Reserveofficials and company bosses across the US. It is also widely watched – and admired – internationally as a barometer of theUS economy. Both liberal and conservative economists have criticizedTrump’s nominated replacementat the BLS and have raised concerns over what will happen to the agency after the dramatic shake-up. Here’s what we know about what’s happening to the bureau. The bureau reports key economic statistics through surveys of employers and prices. Every month, it releases data on the labor market, including the current unemployment rate, and the consumer price index (CPI), which measures the cost of a basket of goods and services. This data is an important monthly snapshot of theUS economyand how it changes over time. Last month, the bureau announced the US had added just 73,000 jobs in July – far lower than expected – and madebig revisionsto previously released stats on the labor market in May and June. The number of jobs added to the economy across those two months was dramatically cut by more than 250,000. Trump, who spent months boasting about the strength of the economy amid fears about the impact of his trade wars, was furious. “Today’s Job Numbers were RIGGED in order to make the Republicans, and ME, look bad,” he declared on social media. Hours after the numbers were released, Trump announced he was firing McEntarfer and that she would “be replaced with someone much more competent and qualified”.",
+      "source": "guardian",
+      "extracted_at": "2025-09-06T11:53:51.050010",
+      "word_count": 301,
+      "category": "business",
+      "ai_analysis": {
+        "headline": "Analysis failed",
+        "summary": "Could not analyze content",
+        "key_topics": [],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": []
+      },
+      "summary": "Could not analyze content",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.theguardian.com/business/2025/sep/06/phone-retailers-lock-doors-tackle-rising-thefts",
+      "title": "UK phone retailers lock shop doors while trading to tackle rising thefts",
+      "content": "Mobile phone retailers are locking their doors during trading hours and considering using “kill switches” to disable stolen devices, as incidents of theft increase more than ninefold in some high streets due to organised crime. VodafoneThree, which operates the largest retail network with 650 stores across the UK, has experienced a 967% increase in theft incidents in the first half of this year compared with the same period in 2024. “In recent months, the telecoms sector has seen an alarming surge in aggressive robberies and attempted robberies in stores, particularly across London and the south-east of England,” said a spokesperson for the company. “VodafoneThree has seen a nine-times increase in these types of incidents.” In response, the company has introduced measures including a locked door policy in some stores, which requires security guards to open the store’s doors to customers during trading hours, rather than them remaining open at all times. “This is a disappointing, but necessary step,” the spokesperson said. Thenewly formed mobile phone company, which employs 4,300 staff at its stores, defines an incident as a robbery, or attempted robbery, by groups of two or more masked individuals who enter a store and threaten staff to gain access to stock cages to steal devices. Retailers have repeatedlyraised concernsover increased levels of shoplifting in recent years. Virgin Media O2, which has 305 stores with about 2,600 employees, has seen more than double the number of robberies and attempted robberies in the first half of this year compared with all of 2024. The company, which is undertaking its biggest ever investment in boosting security at its stores, said the number of attempted robberies had at least doubled annually for the past three years, albeit from a low base in 2022. The investment in new security measures includes increasing the number of security guards, a locked door policy in crime hotspots, installing new panic alarms and enhancing security monitoring systems.",
+      "source": "guardian",
+      "extracted_at": "2025-09-06T11:53:51.092204",
+      "word_count": 319,
+      "category": "business",
+      "ai_analysis": {
+        "headline": "Analysis failed",
+        "summary": "Could not analyze content",
+        "key_topics": [],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": []
+      },
+      "summary": "Could not analyze content",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.theguardian.com/world/2025/sep/06/japans-second-in-line-to-emperor-throne-comes-of-age-amid-succession-debate",
+      "title": "Japan’s second in line to emperor’s throne comes of age amid succession debate",
+      "content": "Japan has heralded the coming of age of Prince Hisahito with an elaborate ceremony at the Imperial Palace, wherea succession crisis is brewing. The nephew of Emperor Naruhito, Hisahito received a black silk and lacquer crown at Saturday’s ceremony in Tokyo, which marks the beginning of his royal adult life. “Thank you very much for bestowing the crown today at the coming-of-age ceremony,” Hisahito said. “I will fulfil my duties, being aware of my responsibilities as an adult member of the imperial family.” Although the emperor has a daughter, Princess Aiko, the 23-year-old has been sidelined by the royal family’s male-only succession rules. “As a young member of the imperial family, I am determined to fulfil my role,” Hisahito said in March. Second in line to become emperor after his father, the 19-year-old appeared at the Tokyo palace to pay his respects to gods and ancestors. Although tradition dictates only a man can carry on the imperial line – which goes back 2,600 years according to legend – opinion polls have shown high public support for a woman taking the throne. Japan has debated the royal succession for decades, with a key government panel in 2005 recommending that it pass to the oldest child regardless of their sex.",
+      "source": "guardian",
+      "extracted_at": "2025-09-06T11:53:51.351042",
+      "word_count": 208,
+      "category": "world",
+      "ai_analysis": {
+        "headline": "Analysis failed",
+        "summary": "Could not analyze content",
+        "key_topics": [],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": []
+      },
+      "summary": "Could not analyze content",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    }
+  ]
+}

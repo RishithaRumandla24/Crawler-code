@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>News Tweet Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #000000 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .stats-bar {
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            padding: 20px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            color: white;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 0.9em;
+            opacity: 0.8;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .source-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: #000000;
+            color: white;
+            padding: 6px 15px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .tweet-content {
+            font-size: 1.1em;
+            line-height: 1.6;
+            color: #333;
+            margin-bottom: 20px;
+            padding-right: 80px;
+        }
+
+        .hashtags-section {
+            margin-bottom: 20px;
+        }
+
+        .hashtag {
+            display: inline-block;
+            background: linear-gradient(45deg, #000000, #764ba2);
+            color: white;
+            padding: 8px 15px;
+            margin: 3px 5px 3px 0;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 500;
+            text-decoration: none;
+            transition: transform 0.2s ease;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .hashtag:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .topics-section {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #000000;
+        }
+
+        .topics-label {
+            font-weight: bold;
+            color: #555;
+            margin-bottom: 10px;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .topic-tag {
+            display: inline-block;
+            background: white;
+            color: #000000;
+            padding: 6px 12px;
+            margin: 3px 5px 3px 0;
+            border-radius: 15px;
+            font-size: 0.85em;
+            border: 1px solid #667eea;
+        }
+
+        .read-article-btn {
+            display: inline-block;
+            background: linear-gradient(45deg, #000000, #764ba2);
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .read-article-btn:hover {
+            background: linear-gradient(45deg, #764ba2, #667eea);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats-bar {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📰 Latest News</h1>
+            <p>Latest trending news with AI-generated summarization</p>
+        </div>
+
+        <div class="stats-bar">
+            <div class="stat-item">
+                <span class="stat-number" id="total-articles">5</span>
+                <span class="stat-label">Articles</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" id="total-sources">2</span>
+                <span class="stat-label">Sources</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-number" id="total-hashtags">25</span>
+                <span class="stat-label">Hashtags</span>
+            </div>
+        </div>
+
+        <div class="grid" id="articles-grid">
+            <!-- Articles will be loaded here by JavaScript -->
+        </div>
+    </div>
+
+    <script>
+        // Your tweet data (replace this with your actual JSON data)
+        const tweetData = [
+            {
+                "tweet": "BREAKING: Wildfires rage across Canada, putting 81 MILLION Americans under air quality alerts. Devastating wildfires are also scorching parts of the US. A toxic cloud is spreading across North America, threatening lives and health.",
+                "hashtags": ["#CanadaWildfires", "#USWildfires", "#AirQuality", "#ToxicSmoke", "#NorthAmerica"],
+                "article_url": "https://www.theguardian.com/world/2025/aug/05/wildfires-canada-us-air-quality-alerts",
+                "topics": ["Wildfires in Canada and US", "Air Quality"],
+                "source": "guardian"
+            },
+            {
+                "tweet": "BREAKING: Trump fires lead official on economic data amid market slump triggered by rising tariffs. Jobs numbers also disappoint, sparking fears of recession.",
+                "hashtags": ["#TrumpEconomy", "#RecessionFear", "#BLSJobsReport", "#Tariffs", "#EconomicCrisis"],
+                "article_url": "https://www.bbc.com/news/articles/cvg3xrrzdr0o",
+                "topics": ["Trump", "BLS", "jobs data"],
+                "source": "bbc"
+            },
+            {
+                "tweet": "History made! Chess grandmaster Magnus Carlsen takes home $250,000 prize at Esports World Cup. Can he dethrone his gaming foes?",
+                "hashtags": ["#MagnusCarlsen", "#EsportsWorldCup", "#ChessEsports", "#GamingNews", "#BigMoneyEsports"],
+                "article_url": "https://www.bbc.com/news/articles/ce3jl1kgyv0o",
+                "topics": ["Esports World Cup", "chess"],
+                "source": "bbc"
+            },
+            {
+                "tweet": "Boosting female empowerment in tech: EY Director Julie McGourty highlights opportunities for women to thrive in cybersecurity. A game-changer for the industry?",
+                "hashtags": ["#WomenInCybersecurity", "#CybersecurityCareers", "#GirlsInTech", "#STEMwomen", "#FemaleEmpowerment"],
+                "article_url": "https://www.theguardian.com/tech-consulting-impacts/2025/jun/30/women-in-tech-how-role-models-at-ey-empower-success",
+                "topics": ["cybersecurity", "women in tech"],
+                "source": "guardian"
+            },
+            {
+                "tweet": "UK heat pump adverts banned for misleading claims about government funding. Consumers left unaware of eligibility criteria & available incentives.",
+                "hashtags": ["#HeatPumpCrisis", "#GreenEnergy", "#GovFunding", "#MisleadingAds", "#UKNews"],
+                "article_url": "https://www.theguardian.com/business/2025/aug/06/two-misleading-heat-pump-adverts-banned-uk-watchdog",
+                "topics": ["heat pumps", "government funding"],
+                "source": "guardian"
+            }
+        ];
+
+        // Function to create article card HTML
+        function createArticleCard(article, index) {
+            const hashtagsHTML = article.hashtags.map(tag => 
+                `<span class="hashtag" onclick="searchHashtag('${tag}')">${tag}</span>`
+            ).join('');
+            
+            const topicsHTML = article.topics.map(topic => 
+                `<span class="topic-tag">${topic}</span>`
+            ).join('');
+
+            return `
+                <div class="card">
+                    <div class="source-badge">${article.source.toUpperCase()}</div>
+                    <div class="tweet-content">${article.tweet}</div>
+                    
+                    <div class="hashtags-section">
+                        ${hashtagsHTML}
+                    </div>
+                    
+                    <div class="topics-section">
+                        <div class="topics-label">Topics</div>
+                        ${topicsHTML}
+                    </div>
+                    
+                    <a href="${article.article_url}" target="_blank" class="read-article-btn">
+                        Read Full Article
+                    </a>
+                </div>
+            `;
+        }
+
+        // Function to load articles
+        function loadArticles() {
+            const grid = document.getElementById('articles-grid');
+            const articlesHTML = tweetData.map((article, index) => 
+                createArticleCard(article, index)
+            ).join('');
+            
+            grid.innerHTML = articlesHTML;
+
+            // Update statistics
+            const totalHashtags = tweetData.reduce((sum, article) => sum + article.hashtags.length, 0);
+            const uniqueSources = new Set(tweetData.map(article => article.source)).size;
+            
+            document.getElementById('total-articles').textContent = tweetData.length;
+            document.getElementById('total-sources').textContent = uniqueSources;
+            document.getElementById('total-hashtags').textContent = totalHashtags;
+        }
+
+        // Function to handle hashtag clicks
+        function searchHashtag(hashtag) {
+            alert(`Searching for ${hashtag}...`);
+            // Here you can implement actual hashtag search functionality
+            console.log(`User clicked on hashtag: ${hashtag}`);
+        }
+
+        // Function to load data from your JSON file
+        function loadFromJSON(jsonData) {
+            // Replace the tweetData array with your JSON data
+            tweetData.length = 0; // Clear existing data
+            tweetData.push(...jsonData);
+            loadArticles();
+        }
+
+        // Load articles when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            loadArticles();
+            
+            // Add entrance animations
+            setTimeout(() => {
+                const cards = document.querySelectorAll('.card');
+                cards.forEach((card, index) => {
+                    card.style.opacity = '0';
+                    card.style.transform = 'translateY(50px)';
+                    
+                    setTimeout(() => {
+                        card.style.transition = 'all 0.6s ease';
+                        card.style.opacity = '1';
+                        card.style.transform = 'translateY(0)';
+                    }, index * 150);
+                });
+            }, 100);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,995 @@
+{
+  "crawl_metadata": {
+    "started": "2025-08-06T14:38:52.349264",
+    "target_sites": [
+      "guardian",
+      "reuters",
+      "bbc"
+    ],
+    "method": "Robust Multi-Site Scraping + AI Analysis",
+    "model_used": "llama3.2:latest",
+    "version": "5.0-ROBUST-FIXED",
+    "completed": "2025-08-06T14:42:30.422202",
+    "success": true,
+    "total_articles": 12
+  },
+  "sites": {
+    "guardian": {
+      "site_name": "guardian",
+      "base_url": "https://www.theguardian.com",
+      "total_articles": 6,
+      "articles": [
+        {
+          "url": "https://www.theguardian.com/tech-consulting-impacts/2025/jun/30/women-in-tech-how-role-models-at-ey-empower-success",
+          "title": "‘We have lots of opportunities’: how women working in tech are empowered by role models at EY",
+          "content": "When Julie McGourty was speaking at a tech conference recently she noticed something different about the room. “It was very nice to look out at the audience and see that the vast majority of them were female,” says the EY director, cybersecurity. “That’s something I’ve never seen at any conference I’ve been to in the last 20 years – when the audiences were always mostly male – so it was really inspiring to see that shift.” EY is leading that shift, thanks to its strategic focus on empowering women in their careers. McGourty’s been in cyber for 20 years and at previous companies she was often the only woman in a team, but this isn’t the case at EY, where women are “very much empowered”, as shown by the large number of female partners it holds. EY cybersecurity partner, Shriparna Ghosh, agrees. Although women can still be under-represented in the cybersecurity field, she says her experience at EY “has been nothing short of extraordinary”, because she’s worked alongside “so many experienced female cyber leaders”. McGourty says the “variety” of her work is her favourite aspect of it. She loves it because “no two days are the same”. She works with clients across all different sectors, from government and utilities, through to big high street retailers and supermarkets. “You can see the difference that our work makes out there,” she says, “and that’s so interesting and fulfilling.” At the start of her career, she wondered if IT was “really just sitting in front of a screen all day and interacting with technology”, but her role actually means she interacts with people as much as technology and there are many other positions in cybersecurity that are “very, very people oriented”, she says. “People would be surprised by the amount of time I spend in my week travelling around the UK to visit clients,” she says. She holds workshops and discussions with people right up to chief executive level, educating them about cybersecurity. “It’s a part of the role that I really do enjoy.” EY partner Kanika Seth agrees cybersecurity is evolving and soft skills are becoming more in-demand: “Cyber isn’t just about technology – it’s also about people,” she says. “There’s a common belief that you need to be highly technical to succeed in cybersecurity. But human and social aspects of cybersecurity are key in preventing and mitigating threats. A deep understanding of the business you’re protecting is also a crucial part of cybersecurity.” McGourty says she relishes the “independence and autonomy” she’s given to manage her time and her working week. “I think this is why people here are so energised and why we enjoy the culture,” she adds. “EY wants to find good people and make sure they stay.” EY wants to encourage that retention because “they realise that having that knowledge and expertise and being able to take that to the next client is good for the individual, but it’s also good for EY. It’s very much a place that likes to encourage people to stay by developing them and giving them an opportunity.” It’s all part of the fascinating dynamism of life at EY. “We have lots of opportunities for training and development and you can learn anything and everything – it doesn’t even have to be within your own particular domains,” McGourty says. “I wanted to learn some of the more legal aspects of technology and regulation and there are courses for that. You get that empowerment to shape your own development with the support of some very inspiring role models who are always willing to coach and develop as well.”",
+          "source": "guardian",
+          "extracted_at": "2025-08-06T14:39:14.534676",
+          "word_count": 604,
+          "category": "general",
+          "ai_analysis": {
+            "headline": "EY leads shift in empowering women in tech",
+            "summary": "EY director Julie McGourty praises the company's focus on female empowerment",
+            "key_topics": [
+              "cybersecurity",
+              "women in tech"
+            ],
+            "sentiment": "positive",
+            "urgency": "medium",
+            "entities": {
+              "person1": "Julie McGourty",
+              "org1": "EY"
+            }
+          },
+          "summary": "EY director Julie McGourty praises the company's focus on female empowerment",
+          "topics": [
+            "cybersecurity",
+            "women in tech"
+          ],
+          "sentiment": "positive",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.theguardian.com/world/2025/aug/04/denmark-mermaid-statue-pornographic-removal",
+          "title": "Denmark to remove ‘pornographic’ mermaid statue, reports say",
+          "content": "A debate has erupted inDenmarkover the fate of a mermaid statue that is to be removed from public view after being decried as “ugly and pornographic” and “a man’s hot dream of what a woman should look like”. The Danish agency for palaces and culture is reportedly removing the 4x6 metreDen Store Havfrue(the Big Mermaid) from Dragør Fort, part of Copenhagen’s former sea fortifications, because it does not align with the cultural heritage of the 1910 landmark. Politiken’s art critic, Mathias Kryger, has branded the statue “ugly and pornographic”. Sorine Gotfredsen, a priest and journalist, wrote in the newspaper Berlingske: “Erecting a statue of a man’s hot dream of what a woman should look like is unlikely to promote many women’s acceptance of their own bodies.” She added: “It’s truly uplifting that many find the statue vulgar, unpoetic, and undesirable, because we’re suffocating in overbearing bodies in public space.” The man behind the 14-tonne sculpture, Peter Bech, has said he does not understand the criticism, saying that the stone figure’s breasts are simply “of a proportional size” to its scale. Others have said the criticism reflects society’s attitudes to women’s bodies more generally – and not in a good way. For Aminata Corr Thrane, Berlingske’s debate editor, the scrutiny of the mermaid’s breasts was tantamount to body shaming. “Do naked female breasts have to have a specific academic shape and size to be allowed to appear in public?” she wrote. Noting that the Big Mermaid was “arguably a bit less naked” than her famed petite contemporary in bronze and granite, the Little Mermaid, Corr Thrane added: “On the other hand, she has bigger breasts, and that’s probably where the problem lies.” She added: “Perhaps the two statues – the Big and the Little Mermaid – represent two sides of woman, and the eternal tug of war about what arealwoman is. And perhaps even what a wrong woman is.” In 2006 the Big Mermaid was erected at Langelinie Pier in Copenhagen, near the Little Mermaid. But it was removed in 2018 after locals denounced it as “the fake and vulgar mermaid”.",
+          "source": "guardian",
+          "extracted_at": "2025-08-06T14:39:18.599026",
+          "word_count": 350,
+          "category": "world",
+          "ai_analysis": {
+            "headline": "null",
+            "summary": "null",
+            "key_topics": [
+              "Denmark",
+              "mermaid statue"
+            ],
+            "sentiment": "negative",
+            "urgency": "low",
+            "entities": {
+              "person1": "Peter Bech",
+              "org1": "Danish agency for palaces and culture",
+              "location1": "Denmark"
+            }
+          },
+          "summary": "null",
+          "topics": [
+            "Denmark",
+            "mermaid statue"
+          ],
+          "sentiment": "negative",
+          "urgency": "low",
+          "entities": []
+        },
+        {
+          "url": "https://www.theguardian.com/technology/2025/aug/05/chat-gpt-swedish-pm-ulf-kristersson-under-fire-for-using-ai-in-role",
+          "title": "‘We didn’t vote for ChatGPT’: Swedish PM under fire for using AI in role",
+          "content": "The Swedish prime minister, Ulf Kristersson, has come under fire after admitting that he regularly consults AI tools for a second opinion in his role running the country. Kristersson, whose Moderate party leads Sweden’s centre-right coalition government, said he used tools including ChatGPT and the French service LeChat. His colleagues also used AI in their daily work, he said. Kristersson told the Swedish business newspaper Dagens industri: “I use it myself quite often. If for nothing else than for a second opinion. What have others done? And should we think the complete opposite? Those types of questions.” Tech experts, however, have raised concerns about politicians using AI tools in such a way, and the Aftonbladet newspaper accused Kristersson in a editorial of having “fallen for the oligarchs’ AI psychosis”. “You have to be very careful,” Simone Fischer-Hübner, a computer science researcher at Karlstad University, told Aftonbladet, warning against using ChatGPT to work with sensitive information. Kristersson’s spokesperson, Tom Samuelsson, later said the prime minister did not take risks in his use of AI. “Naturally it is not security sensitive information that ends up there. It is used more as a ballpark,” he said. But Virginia Dignum, a professor of responsible artificial intelligence at Umeå University, said AI was not capable of giving a meaningful opinion on political ideas, and that it simply reflects the views of those who built it. “The more he relies on AI for simple things, the bigger the risk of an overconfidence in the system. It is a slippery slope,” she told the Dagens Nyheter newspaper. “We must demand that reliability can be guaranteed. We didn’t vote for ChatGPT.”",
+          "source": "guardian",
+          "extracted_at": "2025-08-06T14:39:20.926845",
+          "word_count": 273,
+          "category": "technology",
+          "ai_analysis": {
+            "headline": "Ulf Kristersson uses AI tools for second opinion",
+            "summary": "Swedish Prime Minister Ulf Kristersson has admitted to using AI tools like ChatGPT and LeChat for a second opinion.",
+            "key_topics": [
+              "AI in politics"
+            ],
+            "sentiment": "neutral",
+            "urgency": "low",
+            "entities": {
+              "person": [
+                "Ulf Kristersson"
+              ],
+              "org": [
+                "Moderate party",
+                "LeChat"
+              ]
+            }
+          },
+          "summary": "Swedish Prime Minister Ulf Kristersson has admitted to using AI tools like ChatGPT and LeChat for a second opinion.",
+          "topics": [
+            "AI in politics"
+          ],
+          "sentiment": "neutral",
+          "urgency": "low",
+          "entities": []
+        },
+        {
+          "url": "https://www.theguardian.com/business/2025/aug/06/two-misleading-heat-pump-adverts-banned-uk-watchdog",
+          "title": "Two ‘misleading’ heat pump adverts banned by UK watchdog",
+          "content": "Two more “misleading” adverts promoting heat pumps have been banned by the UK’s advertising watchdog. A week after the Advertising Standards Authoritybanned an Octopus Energy adthat claimed consumers could have a heat pump installed for as little as £500, it has taken action against adverts from the home heating supplier Aira and from EDF Energy. The ASA found that the two ads, which appeared online, omitted key information about the eligibility criteria for government funding available for installing the pumps. The government’sboiler upgrade schemefor England and Wales provides grants of £7,500 to householders who switch from gas boilers to heat pumps. A similar programme, theHome Energy Scotland grant and loan scheme, runs in Scotland. The UK government has a target of 600,000 heat pump installations annually by 2028, but there have been claims thatthe current take-up is too low. The Resolution Foundation thinktank said in April that “the rollout of heat pumps is slow, with fewer than 100,000 fitted into British homes in 2024”. An ad on a Meta platform for Aira, seen in March, said: “Ditch your gas boiler for an Aira heat pump today … £7,500 grant available.” EDF’s Google advert in February said: “Get a £7,500 grant – EDF air source heat pumps.” The ads were identified for investigation by an ASA system that uses artificial intelligence to check ads in specific sectors. The watchdog said of both promotions that “the ad gave the impression consumers would be automatically eligible to receive a government grant of £7,500, and it did not make clear the government funding for a heat pump was subject to eligibility”. It added: “We considered that was material information that should have been included. Because the ad omitted material information, we concluded it was likely to mislead.” The ASA said there were a number of eligibility criteria that consumers needed to satisfy in order to qualify for funding for a heat pump, and that these differed between the two official schemes.",
+          "source": "guardian",
+          "extracted_at": "2025-08-06T14:39:24.909954",
+          "word_count": 327,
+          "category": "business",
+          "ai_analysis": {
+            "headline": "Two more heat pump adverts banned by UK's advertising watchdog",
+            "summary": "Brief summary of the article",
+            "key_topics": [
+              "heat pumps",
+              "government funding"
+            ],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": {
+              "org1": "Aira",
+              "org2": "EDF Energy"
+            }
+          },
+          "summary": "Brief summary of the article",
+          "topics": [
+            "heat pumps",
+            "government funding"
+          ],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.theguardian.com/business/2025/aug/06/miner-glencore-decides-against-moving-stock-market-listing-from-london-to-us",
+          "title": "Miner Glencore decides against moving stock market listing from London to US",
+          "content": "The FTSE 100 miner Glencore has decided to retain its stock market listing in London, rejecting calls for it to move to the US in a boost for theLondon Stock Exchange. It reported a net loss of $655m (£492m) in the first half of 2025, almost triple the $233m loss during the same period last year, amid lower coal prices, copper production problems and uncertainty caused by Donald Trump’s stop-start tariffs, including on US mineral imports. In response, the company launched a $1bn cost-cutting programme to try to shore up profits. Glencore hadlaunched the listing review in February, with the chief executive, Gary Nagle, saying the company needed to “get the right and optimal valuation for our stock”, but on Wednesday he said the company was happy with its London listing. Many company bosses have argued that having a US primary listing, or a secondary listing known as an American depositary receipt, would offer British companies a higher valuation because there is a larger pool of investors. The company cautioned that the position could change in the future, and it would “continue to monitor market developments and keep this topic under review”. Glencore was valued at £35.9bn on Tuesday evening, making it the 21st largest of the FTSE 100 companies by market capitalisation. Its loss would have been one of the biggest sustained by theLondonStock Exchange. Retaining its position in London will mean that Glencore will remain as part of theFTSE100 index, whereas there would be uncertainty over whether it would be eligible for the equivalent S&P 500 index in the US without changing its domicile. Get set for the working day – we'll point you to all the business news and analysis you need every morning after newsletter promotion Glencore said its first-half performance was an “overall solid result, against a macroeconomic environment that was heavily influenced by US tariff policy uncertainty and tensions in the Middle East”.",
+          "source": "guardian",
+          "extracted_at": "2025-08-06T14:39:28.062860",
+          "word_count": 319,
+          "category": "business",
+          "ai_analysis": {
+            "headline": "Glencore to retain London listing",
+            "summary": "Company rejects US move, boosts LSE",
+            "key_topics": [
+              "FTSE 100",
+              "London Stock Exchange"
+            ],
+            "sentiment": "neutral",
+            "urgency": "medium",
+            "entities": {
+              "org1": "Glencore",
+              "location1": "London"
+            }
+          },
+          "summary": "Company rejects US move, boosts LSE",
+          "topics": [
+            "FTSE 100",
+            "London Stock Exchange"
+          ],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.theguardian.com/world/2025/aug/05/wildfires-canada-us-air-quality-alerts",
+          "title": "Canada wildfires: 81 million Americans under air quality alerts as blazes rage",
+          "content": "Hundreds ofwildfirescontinued to burn acrossCanadaand parts of the US on Tuesday sending smoke from the blazes across the region and reducing air quality in both countries. US air quality tanked from the Great Lakes region to the north-east, making skies hazy from Minneapolis to New York City and even prompting a ground stop at Boston’s Logan international airport due to “low visibility” on Monday. Detroit,New York CityandChicagocontinued to record some of the worst air quality in the world on Tuesday, according toIQAir, ranking fourth, 10th and 11th respectively. InCanada, Montreal and Toronto had seen significant improvements by Tuesday and no longer ranked in the top 20 for unhealthy air. About 81 million Americans remain under air quality alerts in Minnesota, Wisconsin, Michigan, northern Indiana, Pennsylvania, New York, New Jersey, Connecticut, Massachusetts, Vermont, Rhode Island, New Hampshire, Delaware and Maine, according to theNational Weather Service. It is expected to improve for most areas by Wednesday. A high-pressure system parked over the midwest is trapping the smoke in place, causing air quality issues to linger for several days, according to theMichigan Department of Environment, Great Lakes, and Energy. There are 747 active wildfires currently burning across Canada, with 507 – over two-thirds – of them out-of-control, according to theCanadian Interagency Forest Fire Centre(CIFFC), a non-profit organization that is owned by government agencies, including 165 in Manitoba, 134 in British Columbia, and 111 in Northwest Territories. Most of the current fires that are causing the poor, smoggy air quality and reduced visibility are connected to warmer-than-average temperatures, drought conditions, decreased levels of snowpack and low soil moisture, according to Natural Resources Canada. All of those factors are driven by global heating, NRC says. In the western US, ahuge wildfirein central California – the Gifford fire – has raged through 72,460 acres in the Los Padres national forest and is only 7%contained, threatening hundreds of homes and so far injuring three people. Firefighters have been battling the blaze, which grew out of several smaller fires that erupted along State Route 166, affecting Santa Barbara and San Luis Obispo counties, since Friday. A warming and drying trend was expected to continue from Wednesday through the weekend, with temperatures up to 90F to 100F (32C to 38C) on Thursday and Friday, with increasing fire behavior, officials said. Red flag warnings remain in place for parts of Nevada, Utah, Colorado and Wyoming due to very dry conditions, low humidity and gusty winds, with western fires creating smoky skies from Los Angeles to San Diego and to Las Vegas.",
+          "source": "guardian",
+          "extracted_at": "2025-08-06T14:39:31.980421",
+          "word_count": 421,
+          "category": "world",
+          "ai_analysis": {
+            "headline": "Main headline",
+            "summary": "Brief summary",
+            "key_topics": [
+              "Wildfires in Canada and US",
+              "Air Quality"
+            ],
+            "sentiment": "negative",
+            "urgency": "high",
+            "entities": {
+              "locations": [
+                "Canada",
+                "US",
+                "Minnesota",
+                "Wisconsin",
+                "Michigan",
+                "Indiana",
+                "Pennsylvania",
+                "New York",
+                "New Jersey",
+                "Connecticut",
+                "Massachusetts",
+                "Vermont",
+                "Rhode Island",
+                "New Hampshire",
+                "Delaware",
+                "Maine"
+              ],
+              "organizations": [
+                "National Weather Service"
+              ]
+            }
+          },
+          "summary": "Brief summary",
+          "topics": [
+            "Wildfires in Canada and US",
+            "Air Quality"
+          ],
+          "sentiment": "negative",
+          "urgency": "high",
+          "entities": []
+        }
+      ],
+      "site_summary": {
+        "total_articles": 6,
+        "sources_covered": 1,
+        "source_distribution": {
+          "guardian": 6
+        },
+        "category_distribution": {
+          "general": 1,
+          "world": 2,
+          "technology": 1,
+          "business": 2
+        },
+        "top_topics": [
+          [
+            "cybersecurity",
+            1
+          ],
+          [
+            "women in tech",
+            1
+          ],
+          [
+            "Denmark",
+            1
+          ],
+          [
+            "mermaid statue",
+            1
+          ],
+          [
+            "AI in politics",
+            1
+          ],
+          [
+            "heat pumps",
+            1
+          ],
+          [
+            "government funding",
+            1
+          ],
+          [
+            "FTSE 100",
+            1
+          ],
+          [
+            "London Stock Exchange",
+            1
+          ],
+          [
+            "Wildfires in Canada and US",
+            1
+          ],
+          [
+            "Air Quality",
+            1
+          ]
+        ],
+        "top_entities": [],
+        "sentiment_analysis": {
+          "positive": 1,
+          "negative": 2,
+          "neutral": 3
+        },
+        "urgency_analysis": {
+          "high": 1,
+          "medium": 3,
+          "low": 2
+        },
+        "avg_word_count": 382.3333333333333
+      }
+    },
+    "bbc": {
+      "site_name": "bbc",
+      "base_url": "https://www.bbc.com",
+      "total_articles": 6,
+      "articles": [
+        {
+          "url": "https://www.bbc.com/news/articles/c3v3w62ekq2o",
+          "title": "Why Donald Trump is talking about actress Sydney Sweeney",
+          "content": "President Donald Trump has praised actress Sydney Sweeney in the wake of a social media backlash against an advertisement she features in.\"Sydney Sweeney, a registered Republican, has the HOTTEST ad out there,\" he wrote in a Truth Social post on Monday. \"Go get 'em Sydney!\"The Emmy-nominated actress, who starred in Euphoria and The White Lotus, appears in a jeans advertisement for American Eagle where she says: \"Genes are passed down from parents to offspring, often determining traits like hair colour, personality and even eye colour. My jeans are blue.\"Some criticised the 27-year-old blue-eyed star's wordplay in the commercial, which sparked a debate over race and beauty standards.American Eagle has defended the advert, saying it is purely referring to the company's denim jeans. American Eagle released the advertising campaign with Sweeney on 23 July.The slogan \"Sydney Sweeney has great jeans\" appeared on television, social media and on the outside of storefronts.Almost instantly, it received pushback from some on social media.They criticised the advert's genes pun - including one line which said the blonde-haired, blue-eyed actress \"has great jeans\" - as echoing rhetoric associated with eugenics, the discredited belief that humanity could be improved through selective breeding.Others, however, backed Sweeney and described the outrage as overblown.Reports later surfaced that Sweeney is a registered Republican in Florida. Shortly after, Trump made comments about the row and expressed his support for the actress, whom he described as a \"registered Republican\".Sweeney, meanwhile, has not commented on the backlash or confirmed her political affiliation. On Sunday, reporters travelling with the US president asked him about Sweeney.\"You'd be surprised at how many people are Republicans,\" Trump said after a reporter stated that the White Lotus star is a registered Republican.\"That's what I wouldn't have known, but I'm glad you told me that. If Sydney Sweeney is a registered Republican, I think her ad is fantastic,\" Trump said on Sunday.Even before Trump weighed in, the saga had been the focus of conservative media with some suggesting the advert had been not only a great promotion for American Eagle - but also for the political party.",
+          "source": "bbc",
+          "extracted_at": "2025-08-06T14:40:42.598294",
+          "word_count": 347,
+          "category": "general",
+          "ai_analysis": {
+            "headline": "President Donald Trump praises Sydney Sweeney",
+            "summary": "Sydney Sweeney, a registered Republican, has been praised by President Donald Trump after a social media backlash against an advertisement she features in.",
+            "key_topics": [
+              "Trump",
+              "Sweeney",
+              "American Eagle"
+            ],
+            "sentiment": "positive",
+            "urgency": "low",
+            "entities": {
+              "person1": "Sydney Sweeney",
+              "org1": "American Eagle"
+            }
+          },
+          "summary": "Sydney Sweeney, a registered Republican, has been praised by President Donald Trump after a social media backlash against an advertisement she features in.",
+          "topics": [
+            "Trump",
+            "Sweeney",
+            "American Eagle"
+          ],
+          "sentiment": "positive",
+          "urgency": "low",
+          "entities": []
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cvg3xrrzdr0o",
+          "title": "Trump fires lead official on economic data as tariffs cause market drop",
+          "content": "US President Donald Trump has fired the boss of one of America's most important economic institutions hours after weaker-than-expected jobs data stoked further alarm about his tariff policy.On social media Trump claimed that Erika McEntarfer, commissioner of the Bureau of Labor Statistics (BLS), had \"RIGGED\" jobs figures \"to make the Republicans, and ME, look bad\".The unprecedented move by the White House sparked accusations that Trump was politicising economic data.The Senate's top Democrat, Chuck Schumer, said the president was \"a bad leader\" who \"shoots the messenger\" for weak statistics. US stock markets wererattled on Friday after Trump, a Republican, forged ahead with his plans to raise import tariffs on goods from countries around the world.Figures were then released by BLS showing that employers in the US added just 73,000 jobs in July, far below forecasts of 109,000 new roles.The agency also revised down employment growth in May and June, reporting 250,000 fewer jobs than previously thought. It was the largest downward revision in employment figures - apart from the Covid-era - since 1979.It is not unusual for the BLS to amend jobs figures as more data comes to light, however. During Joe Biden's presidency, statistics for 12 months over 2023-4 were retroactively revised downward by 818,000 jobs.Though this month's changes were much larger than usual, analysts said the updates were consistent with other data showing slowdown.The president posted on Truth Social on Friday: \"The Economy is BOOMING under 'TRUMP.'\"But Heather Long, chief economist at the Navy Federal Credit Union, said the job figures were a \"gamechanger\", adding that \"the labor market is deteriorating quickly\" because of uncertainty caused by Trump's tariffs.The president has dismissed concerns about his tariff plans, which he says will boost manufacturing in the US and rebalance global trade.But data this week and a string of updates from companies on tariff costs have made those forecasts harder to ignore.On the decision to sack McEntarfer, former US Treasury Secretary Larry Summers said: \"Firing the head of a key government agency because you don't like the numbers they report, which come from surveys using long established procedures, is what happens in authoritarian countries, not democratic ones.\"Friends of BLS, a group whose members include two former commissioners of the agency, said: \"When leaders of other nations have politicized economic data, it has destroyed public trust in all official statistics and in government science.\"McEntarfer called her time as commissioner \"the honour of my life\", while describing the agency's work as \"vital and important\". Leading US stock market indices all closed sharply lower on Friday.Trump has attacked key economic figures in the past, most recently Jerome Powell, chair of the US Federal Reserve, as the central bank continues to leave interest rates unchanged.Trump is demanding a cut, but the Fed is holding fire until it sees the full impact of tariffs on the US economy.In the aftermath of the jobs report, Trump launched a further salvo at Powell, stating he should also be put \"out to pasture\".A member of the Fed's rate-setting committee, Adriana Kugler, is resigning early giving Trump an opportunity to install someone new. Her term was due to end next January.The head of the Labour Department, which oversees the BLS, wrote on social media that the agency's deputy commissioner William Wiatrowski would step into the role during the search for a replacement.The Labour Department did not immediately respond to a request for comment.Some analysts speculated that the jobs data could reflect a hit to small businesses, which are typically slower to respond to surveys and are especially vulnerable to tariffs.McEntarfer worked for the government for more than 20 years before being nominated by Biden to lead the BLS in 2023. She was later confirmed near unanimously by the US Senate, including by current Vice-President JD Vance, who was then an Ohio senator.Michael Strain, director of economic policy studies at the right-leaning American Enterprise Institute, defended Entarfer, saying she had conducted herself with \"great integrity\".\"It is imperative that decisionmakers understand that government statistics are unbiased and of the highest quality. By casting doubt on that, the President is damaging the United States,\" he wrote on social media.Jed Kolko, a senior fellow at the Peterson Institute for International Economics, said the firing raised serious alarm.\"For six months, I've said that threats to economic data have been more collateral damage than intentional harm. No longer. Firing the head of the BLS is five-alarm intentional harm to the integrity of US economic data and the entire statistical system,\" he wrote on social media.Trump defended the decision and said her departure was needed to ensure there were \"people that we can trust\" in these posts.\"Why should anybody trust numbers?\" the presi",
+          "source": "bbc",
+          "extracted_at": "2025-08-06T14:40:45.780712",
+          "word_count": 821,
+          "category": "general",
+          "ai_analysis": {
+            "headline": "US President Donald Trump fires BLS commissioner Erika McEntarfer",
+            "summary": "Brief summary of the article",
+            "key_topics": [
+              "Trump",
+              "BLS",
+              "jobs data"
+            ],
+            "sentiment": "negative",
+            "urgency": "high",
+            "entities": {
+              "person1": "Donald Trump",
+              "org1": "Bureau of Labor Statistics"
+            }
+          },
+          "summary": "Brief summary of the article",
+          "topics": [
+            "Trump",
+            "BLS",
+            "jobs data"
+          ],
+          "sentiment": "negative",
+          "urgency": "high",
+          "entities": []
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/c776njyl74po",
+          "title": "Besieged Sudan city residents face starvation, UN warns",
+          "content": "The UN's food agency has warned that families trapped within the besieged Sudanese city of el-Fasher face starvation.The World Food Programme (WFP) said it had not been able to deliver food to the city in the western Darfur region by road for more than a year.El-Fasher has been surrounded by paramilitary fighters from the Rapid Support Forces (RSF) for nearly 16 months - determined to seize it from Sudan's army.The WFP warning comes as local activists have already begun reporting deaths by starvation in the city, which is still home to about 300,000 people. Sudan was plunged into a civil war in April 2023 after a vicious power struggle erupted between the army and its former ally, the RSF - creating one of the world's worst humanitarian crises.The UN's children's agency (Unicef) has also issued a statement saying malnutrition is rife across the country, with many children \"reduced to skin and bones\".Sudan war: A simple guide to what is happeningSudan in danger of self-destructing as conflict and famine reignSudanese eating charcoal and leaves to survive, aid agency warns The WFP warning echoes a recent appeal for urgent support from the North Darfur Governor Al-Hafiz Bakhit, who said the living situation in el-Fasher had become unbearable.Bakhit is aligned with Sudan's military-led government, which is trying to retain control of the city, its last foothold in Darfur.The RSF's battle to seize el-Fasher from the Sudanese armyhas intensified in recent months, after the paramilitaries were driven out of the capital, Khartoum.UN statistics in early July showed that 38% of children under the age of five in camps for internally displaced people within and near el-Fasher suffered from acute malnutrition.The WFP said severe food shortages had drastically driven up prices for scarce supplies in el-Fasher, and cited reports that people were eating animal fodder and food waste to try to survive.The agency did not name the party responsible - but the RSF has cut trade routes and blocked supply lines to the city.\"Everyone in el-Fasher is facing a daily struggle to survive,\" said Eric Perdison, WFP's regional director for eastern and southern Africa.\"People's coping mechanisms have been completely exhausted by over two years of war. Without immediate and sustained access, lives will be lost,\" he added.The agency quoted an eight-year-old girl, Sondos, who had fled the city with five family members.\"In el-Fasher there was a lot of shelling and hunger. Only hunger and bombs,\" the girl said, adding that the family had been surviving on only millet.The WFP said it had trucks loaded with food and nutrition assistance ready to go, and had received clearance from the Sudanese government to proceed to el-Fasher.It is still waiting for word from the RSF on whether it would support a pause in fighting to allow the goods into the city.The UN has been pushing for a week-long humanitarian truce since early June, when a UN convoy on the way to el-Fasher was attacked - with the army and the RSF blaming each other for the strike.Sudan's state news agency reported that head of the armed forces Gen Abdel Fattah al-Burhan - the country's de facto leader - had agreed to the temporary ceasefire.The RSF did not officially respond. However, reports quoting RSF advisers said the group had rejected the initiative as it believed the truce would be used to facilitate the delivery of food and ammunition to \"Burhan's besieged militias\" inside el-Fasher.They also claimed the RSF and its allies were setting up \"safe routes\" for civilians to leave the city.Last month the International Organization for Migration (IOM) said more than one million people had fled el-Fasher since the conflict began,including those from the nearby Zamzam camp that was seized by the RSF in April.The BBC has heard first-hand accounts of their desperate flight from intensified bombing of el-Fasher, and attacks by RSF-allied gangs on the road.The WFP said it had made modest progress in delivering food assistance to some other parts of Darfur, but said those fragile gains risked being reversed when roads were closed by the coming rainy season.Unicef's Sudan representative Sheldon Yett also said some conditions were slowly improving in areas of central Sudan, which had recently become accessible to aid workers after the Sudanese army drove out RSF fighters.But he said resources were stretched to the limit because of recent funding cuts, apparently referring to US President Donald Trump administration's drastic decrease in international aid.\"It is a looming catastrophe,\" he said.\"We are on the verge of irreversible damage to an entire generation of children, not because we lack the knowledge or the tools to save them, but because we are collectively failing to act with the urgency, and at the scale this crisis demands. We need access to these children.\" BBC smuggles in phones to reveal hunger and fearLast surgeons standing in Sudan's siege cityThe mother and children trapped between",
+          "source": "bbc",
+          "extracted_at": "2025-08-06T14:40:48.849796",
+          "word_count": 829,
+          "category": "general",
+          "ai_analysis": {
+            "location1": "el-Fasher",
+            "org1": "UN",
+            "person1": ""
+          },
+          "summary": "No summary available",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cvg3pp52m65o",
+          "title": "Great Barrier Reef suffers worst coral decline on record",
+          "content": "Parts of the Great Barrier Reef have suffered the largest annual decline in coral cover since records began nearly 40 years ago, according to a new report.Northern and southern branches of the sprawling Australian reef both suffered their most widespread coral bleaching,the Australian Institute of Marine Science (AIMS)found.Reefs have been battered in recent months by tropical cyclones and outbreaks of crown-of-thorns starfish that feast on coral, but heat stress driven by climate change is the predominant reason, AIMS said.AIMS warns the habitat may reach a tipping point where coral cannot recover fast enough between catastrophic events and faces a \"volatile\" future. The 'underwater bushfire' cooking Australia's reefsA really simple guide to climate change AIMS surveyed the health of 124 coral reefs between August 2024 and May 2025. It has been performing surveys since 1986.Often dubbed the world's largest living structure, the Great Barrier Reef is a 2,300km (1,429-mile) expanse of tropical corals that houses a stunning array of biodiversity. Repeated bleaching events are turning vast swaths of once-vibrant coral white.Australia's second largest reef, Ningaloo – on Australia's western coast – has also experienced repeated bleaching, and this year both major reefs simultaneously turned white for the first time ever.Coral is vital to the planet. Nicknamed the sea's architect, it builds vast structures that house an estimated 25% of all marine species.Bleaching happens when coral gets stressed and turns white because the water it lives in is too hot. Stressed coral will probably die if it experiences temperatures 1C (1.8F) above its thermal limit for two months. If waters are 2C higher, it can survive around one month.Unusually warm tropical waters triggeredwidespread coral bleaching on the Great Barrier Reef in 2024and in the first few months of 2025, the sixth such event since 2016.As well as climate change,natural weather patterns like El Niñocan also play a role in mass bleaching events.The reef has \"experienced unprecedented levels of heat stress, which caused the most spatially extensive and severe bleaching recorded to date,\" the report found.Any recovery could take years and was dependent on future coral reproduction and minimal environmental disturbance, according to the report.In the latest AIMS survey results, the most affected coral species were the Acropora, which are susceptible to heat stress and a favoured food of the crown-of-thorns starfish.\"These corals are the fastest to grow and are the first to go,\" AIMS research lead Dr Mike Emslie told ABC News.\"The Great Barrier Reef is such a beautiful, iconic place, it's really, really worth fighting for. And if we can give it a chance, it's shown an inherent ability to recover,\" he said. There has been some success with the Australian government's crown-of-thorns starfish culling programme, which has killed over 50,000 starfish by injecting them with vinegar or ox bile.\"Due to crown-of-thorns starfish control activities, there were no potential, established, or severe outbreaks of crown-of-thorns starfish recorded on Central GBR reefs in 2025,\" the AIMS report noted.The creatures are native to the Great Barrier Reef and are capable of eating vast amounts of coral. But since the 1960s their numbers have increased significantly, with nutrients from land-based agriculture run-off regarded as the most likely cause. Richard Leck from the global environmental charity WWF said the report shows that the reef is an \"ecosystem under incredible stress\" and scientists are concerned about what happens when \"the reef does not keep bouncing back the way it has,\" he told news agency AFP.Leck said some coral reefs around the world are already beyond recovery, warning the Great Barrier Reef could suffer the same fate without ambitious and rapid climate action.The Great Barrier Reef has been heritage-listed for over 40 years, but Unesco warns the Australian icon is \"in danger\" from warming seas and pollution.",
+          "source": "bbc",
+          "extracted_at": "2025-08-06T14:40:52.809954",
+          "word_count": 620,
+          "category": "general",
+          "ai_analysis": {
+            "location": "Australia"
+          },
+          "summary": "No summary available",
+          "topics": [],
+          "sentiment": "neutral",
+          "urgency": "medium",
+          "entities": []
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/cp3l4qz1l9qo",
+          "title": "Will new greener brake pads be more expensive?",
+          "content": "Garage owner Kevan Gibbons has noticed many changes in his 45 years in the motor trade.Cars are much bigger than when he started out. Driving styles have changed too, with more frequent stopping.All that starting and stopping, which tends to happen more when driving in urban areas, wears down brakes faster.So do heavier vehicles and higher temperatures.Brake pad quality and prices have also lowered over time, in Mr Gibbons' experience.This is significant because \"the poorer the quality, the more dust you get\", he explains. There are two main ways that manufacturers will reduce brake emissions, Mr Cuenot says.The cheapest method involves applying a coating that strengthens brake discs and thus reduces wear. Manufacturers can also change the composition of the brake pads to lower-wear materials.Different regions have embraced different brake pad components, with a focus on either performance or comfort. Africa, Europe, Latin America and South Asia tend to use low-steel brake pads, which are more responsive to the driver.Non-asbestos organic brake pads are used more in North America and East Asia. They allow smoother driving over long distances, as well as significant reductions in PM10.There are also concerns about the toxicity of brake pad components, which can affect water quality and human health. The EU bans asbestos in brake pads, while California goes further in also restricting copper.Euro 7 does not further limit materials in brake pads. In general, EIT Urban Mobility is concerned that low-wear brake systems might use more toxic materials. But some manufacturers have decided to go further than the regulations. The Greentell brake set of Italian brake manufacturer Brembo does not contain copper, cobalt or nickel.Greentell relies on a technique called laser metal deposition, which uses a high-powered laser beam to melt a material (such as a powdered metal) and layer it onto a surface.Fabiano Carminati, Brembo's head of brake-disc development, says that the company chose laser metal deposition for this premium brake product because it produces the best results in terms of both emissions reduction and driving enjoyment.Brembo reports that with Greentell, PM10 emissions are reduced by around 60 to 90% in lab-based testing, depending on the vehicle and its original braking system.The auto parts maker Tenneco also offers copper-free, lower-emissions brake products. According to the company, its Fuse+ brake pads, which use a new friction material, reduced PM10 emissions by 60% in internal tests.They also help reduce noise – an aspect that drivers of electric vehicles tend to notice more, such as squeaky brakes. As for other materials, EIT Urban Mobility estimates that replacing grey cast iron discs with carbon-ceramic composite discs reduces PM10 by 81%.Particle filters can also be fitted to collect the brake dust. But regularly maintaining the filter may be a burden for the vehicle owner, Mr Cuenot says. And \"if you don't maintain the filter, then the emissions will go in the atmosphere.\"Drum brakes might also see a resurgence because of Euro 7. In drum brakes, friction is generated by brake shoes pressing against the interior of a rotating drum. Because \"they keep everything inside the drum,\" as Mr Cuenot says, the particles are also contained.Tenneco has noticed that though drum brake demand in the automotive aftermarket was previously declining rapidly, this has slowed.According to EIT Urban Mobility, drum brakes produce around 23% less wear than disc brakes, which involve a rotating disc and brake pads. However, drum brakes have typically been less durable than disc brakes, particularly in high heat.With less-emitting brake systems, drivers might eventually notice less brake dust accumulating on the rims of their wheels, according to Mr Cuenot. Car makers, meanwhile, may notice more expensive brake parts. Companies will have to contend with the added costs of not just research and development and different materials, but also potentially new testing systems to comply with regulations.Luxury and premium vehicles may already be fitted out with low-emissions brake systems, which are costlier. The EU regulations will lead to these being extended to more affordable cars as well.But the picture will be different in places without limits on non-exhaust emissions, like the UK.In Mr Gibbons' experience, working in Manchester in the north of England, nine out of 10 customers don't care about the health or environmental effects of things like brake dust.Given the high cost of living, \"it just comes down to one word, and that's money.\"On the plus side, lowering brake emissions should improve air quality. But mobility experts emphasise that this is only a very limited solution to the health and environmental effects of cars, including electric ones.\"I think it's good that there is a specific and concrete call for action,\" Ms Diaz says. \"It's absolutely necessary.\" But she stresses that bigger wins will come from reor",
+          "source": "bbc",
+          "extracted_at": "2025-08-06T14:40:55.652794",
+          "word_count": 835,
+          "category": "general",
+          "ai_analysis": {
+            "headline": "null",
+            "summary": "null",
+            "key_topics": [
+              "null"
+            ],
+            "sentiment": "null",
+            "urgency": "null",
+            "entities": {
+              "person1": "Kevan Gibbons",
+              "org1": "BBC",
+              "location1": "Africa"
+            }
+          },
+          "summary": "null",
+          "topics": [
+            "null"
+          ],
+          "sentiment": "null",
+          "urgency": "null",
+          "entities": []
+        },
+        {
+          "url": "https://www.bbc.com/news/articles/ce3jl1kgyv0o",
+          "title": "Chess grandmaster Carlsen wins at Esports World Cup",
+          "content": "Number one grandmaster, Magnus Carlsen, has won the inaugural online chess competition at the Esports World Cup. The 34-year-old Norwegian will take home $250,000 (around £188,000).The Esports World Cup (EWC) being held in Riyadh, Saudi Arabia is one of the biggest multi-discipline tournaments in competitive professional gaming.The inclusion of chess in this year's schedule was somewhat controversial, but the tournament's organisers argued it counted as an esport as it is played by millions of people of all ages. This is the second time the EWC has been staged and it comes with a total prize pot of around $70m (£50m).Over a period of seven weeks, teams from around the world compete across 25 popular games, including Call of Duty, Street Fighter and League of Legends.The EWC said including chess this year has seen the game reach a \"new milestone\", 139 years after the first World Chess Champion was crowned.At the Esports world cup, competitors sit at their computer on a stage in front of a live audience, wearing heart-rate monitors. Much like with traditional sport, there are large screens, big name sponsors and commentators.A number of grandmasters took part in the online competition, which saw players go through a group stage before the top-scorers made it to the playoffs.It was the world's best traditional chess player who cinched the title, after beating number eight Alireza Firouzja.Carlsen is no stranger toembracing modernity in the game. Last year, he said he would return to a major chess competition after the sport's governing body agreed torelax its dress code.Carlsen had quit the World Rapid and Blitz Chess Championships in New York, where he was defending his title, when he was told he could not continue playing while wearing jeans.\"It's been an amazing show, unlike anything that I've seen so far,\" said Carlsen after lifting the gold-plated EWC trophy.\"I really hope that this is a big part of the future for chess.\"Maybe we can get on a bigger stage next time,\" he added as it had proved popular at the tournament.",
+          "source": "bbc",
+          "extracted_at": "2025-08-06T14:41:00.852678",
+          "word_count": 337,
+          "category": "general",
+          "ai_analysis": {
+            "headline": "Magnus Carlsen wins inaugural online chess competition at Esports World Cup",
+            "summary": "Carlsen takes home $250,000 prize",
+            "key_topics": [
+              "Esports World Cup",
+              "chess"
+            ],
+            "sentiment": "positive",
+            "urgency": "high",
+            "entities": {
+              "person1": "Magnus Carlsen",
+              "org1": "Esports World Cup",
+              "location1": "Saudi Arabia"
+            }
+          },
+          "summary": "Carlsen takes home $250,000 prize",
+          "topics": [
+            "Esports World Cup",
+            "chess"
+          ],
+          "sentiment": "positive",
+          "urgency": "high",
+          "entities": []
+        }
+      ],
+      "site_summary": {
+        "total_articles": 6,
+        "sources_covered": 1,
+        "source_distribution": {
+          "bbc": 6
+        },
+        "category_distribution": {
+          "general": 6
+        },
+        "top_topics": [
+          [
+            "Trump",
+            2
+          ],
+          [
+            "Sweeney",
+            1
+          ],
+          [
+            "American Eagle",
+            1
+          ],
+          [
+            "BLS",
+            1
+          ],
+          [
+            "jobs data",
+            1
+          ],
+          [
+            "null",
+            1
+          ],
+          [
+            "Esports World Cup",
+            1
+          ],
+          [
+            "chess",
+            1
+          ]
+        ],
+        "top_entities": [],
+        "sentiment_analysis": {
+          "positive": 2,
+          "negative": 1,
+          "neutral": 2
+        },
+        "urgency_analysis": {
+          "high": 2,
+          "medium": 2,
+          "low": 1
+        },
+        "avg_word_count": 631.5
+      }
+    }
+  },
+  "cross_site_analysis": {
+    "total_articles": 12,
+    "sources_covered": 2,
+    "source_distribution": {
+      "guardian": 6,
+      "bbc": 6
+    },
+    "category_distribution": {
+      "general": 7,
+      "world": 2,
+      "technology": 1,
+      "business": 2
+    },
+    "top_topics": [
+      [
+        "Trump",
+        2
+      ],
+      [
+        "cybersecurity",
+        1
+      ],
+      [
+        "women in tech",
+        1
+      ],
+      [
+        "Denmark",
+        1
+      ],
+      [
+        "mermaid statue",
+        1
+      ],
+      [
+        "AI in politics",
+        1
+      ],
+      [
+        "heat pumps",
+        1
+      ],
+      [
+        "government funding",
+        1
+      ],
+      [
+        "FTSE 100",
+        1
+      ],
+      [
+        "London Stock Exchange",
+        1
+      ],
+      [
+        "Wildfires in Canada and US",
+        1
+      ],
+      [
+        "Air Quality",
+        1
+      ],
+      [
+        "Sweeney",
+        1
+      ],
+      [
+        "American Eagle",
+        1
+      ],
+      [
+        "BLS",
+        1
+      ]
+    ],
+    "top_entities": [],
+    "sentiment_analysis": {
+      "positive": 3,
+      "negative": 3,
+      "neutral": 5
+    },
+    "urgency_analysis": {
+      "high": 3,
+      "medium": 5,
+      "low": 3
+    },
+    "avg_word_count": 506.9166666666667
+  },
+  "all_articles": [
+    {
+      "url": "https://www.theguardian.com/tech-consulting-impacts/2025/jun/30/women-in-tech-how-role-models-at-ey-empower-success",
+      "title": "‘We have lots of opportunities’: how women working in tech are empowered by role models at EY",
+      "content": "When Julie McGourty was speaking at a tech conference recently she noticed something different about the room. “It was very nice to look out at the audience and see that the vast majority of them were female,” says the EY director, cybersecurity. “That’s something I’ve never seen at any conference I’ve been to in the last 20 years – when the audiences were always mostly male – so it was really inspiring to see that shift.” EY is leading that shift, thanks to its strategic focus on empowering women in their careers. McGourty’s been in cyber for 20 years and at previous companies she was often the only woman in a team, but this isn’t the case at EY, where women are “very much empowered”, as shown by the large number of female partners it holds. EY cybersecurity partner, Shriparna Ghosh, agrees. Although women can still be under-represented in the cybersecurity field, she says her experience at EY “has been nothing short of extraordinary”, because she’s worked alongside “so many experienced female cyber leaders”. McGourty says the “variety” of her work is her favourite aspect of it. She loves it because “no two days are the same”. She works with clients across all different sectors, from government and utilities, through to big high street retailers and supermarkets. “You can see the difference that our work makes out there,” she says, “and that’s so interesting and fulfilling.” At the start of her career, she wondered if IT was “really just sitting in front of a screen all day and interacting with technology”, but her role actually means she interacts with people as much as technology and there are many other positions in cybersecurity that are “very, very people oriented”, she says. “People would be surprised by the amount of time I spend in my week travelling around the UK to visit clients,” she says. She holds workshops and discussions with people right up to chief executive level, educating them about cybersecurity. “It’s a part of the role that I really do enjoy.” EY partner Kanika Seth agrees cybersecurity is evolving and soft skills are becoming more in-demand: “Cyber isn’t just about technology – it’s also about people,” she says. “There’s a common belief that you need to be highly technical to succeed in cybersecurity. But human and social aspects of cybersecurity are key in preventing and mitigating threats. A deep understanding of the business you’re protecting is also a crucial part of cybersecurity.” McGourty says she relishes the “independence and autonomy” she’s given to manage her time and her working week. “I think this is why people here are so energised and why we enjoy the culture,” she adds. “EY wants to find good people and make sure they stay.” EY wants to encourage that retention because “they realise that having that knowledge and expertise and being able to take that to the next client is good for the individual, but it’s also good for EY. It’s very much a place that likes to encourage people to stay by developing them and giving them an opportunity.” It’s all part of the fascinating dynamism of life at EY. “We have lots of opportunities for training and development and you can learn anything and everything – it doesn’t even have to be within your own particular domains,” McGourty says. “I wanted to learn some of the more legal aspects of technology and regulation and there are courses for that. You get that empowerment to shape your own development with the support of some very inspiring role models who are always willing to coach and develop as well.”",
+      "source": "guardian",
+      "extracted_at": "2025-08-06T14:39:14.534676",
+      "word_count": 604,
+      "category": "general",
+      "ai_analysis": {
+        "headline": "EY leads shift in empowering women in tech",
+        "summary": "EY director Julie McGourty praises the company's focus on female empowerment",
+        "key_topics": [
+          "cybersecurity",
+          "women in tech"
+        ],
+        "sentiment": "positive",
+        "urgency": "medium",
+        "entities": {
+          "person1": "Julie McGourty",
+          "org1": "EY"
+        }
+      },
+      "summary": "EY director Julie McGourty praises the company's focus on female empowerment",
+      "topics": [
+        "cybersecurity",
+        "women in tech"
+      ],
+      "sentiment": "positive",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.theguardian.com/world/2025/aug/04/denmark-mermaid-statue-pornographic-removal",
+      "title": "Denmark to remove ‘pornographic’ mermaid statue, reports say",
+      "content": "A debate has erupted inDenmarkover the fate of a mermaid statue that is to be removed from public view after being decried as “ugly and pornographic” and “a man’s hot dream of what a woman should look like”. The Danish agency for palaces and culture is reportedly removing the 4x6 metreDen Store Havfrue(the Big Mermaid) from Dragør Fort, part of Copenhagen’s former sea fortifications, because it does not align with the cultural heritage of the 1910 landmark. Politiken’s art critic, Mathias Kryger, has branded the statue “ugly and pornographic”. Sorine Gotfredsen, a priest and journalist, wrote in the newspaper Berlingske: “Erecting a statue of a man’s hot dream of what a woman should look like is unlikely to promote many women’s acceptance of their own bodies.” She added: “It’s truly uplifting that many find the statue vulgar, unpoetic, and undesirable, because we’re suffocating in overbearing bodies in public space.” The man behind the 14-tonne sculpture, Peter Bech, has said he does not understand the criticism, saying that the stone figure’s breasts are simply “of a proportional size” to its scale. Others have said the criticism reflects society’s attitudes to women’s bodies more generally – and not in a good way. For Aminata Corr Thrane, Berlingske’s debate editor, the scrutiny of the mermaid’s breasts was tantamount to body shaming. “Do naked female breasts have to have a specific academic shape and size to be allowed to appear in public?” she wrote. Noting that the Big Mermaid was “arguably a bit less naked” than her famed petite contemporary in bronze and granite, the Little Mermaid, Corr Thrane added: “On the other hand, she has bigger breasts, and that’s probably where the problem lies.” She added: “Perhaps the two statues – the Big and the Little Mermaid – represent two sides of woman, and the eternal tug of war about what arealwoman is. And perhaps even what a wrong woman is.” In 2006 the Big Mermaid was erected at Langelinie Pier in Copenhagen, near the Little Mermaid. But it was removed in 2018 after locals denounced it as “the fake and vulgar mermaid”.",
+      "source": "guardian",
+      "extracted_at": "2025-08-06T14:39:18.599026",
+      "word_count": 350,
+      "category": "world",
+      "ai_analysis": {
+        "headline": "null",
+        "summary": "null",
+        "key_topics": [
+          "Denmark",
+          "mermaid statue"
+        ],
+        "sentiment": "negative",
+        "urgency": "low",
+        "entities": {
+          "person1": "Peter Bech",
+          "org1": "Danish agency for palaces and culture",
+          "location1": "Denmark"
+        }
+      },
+      "summary": "null",
+      "topics": [
+        "Denmark",
+        "mermaid statue"
+      ],
+      "sentiment": "negative",
+      "urgency": "low",
+      "entities": []
+    },
+    {
+      "url": "https://www.theguardian.com/technology/2025/aug/05/chat-gpt-swedish-pm-ulf-kristersson-under-fire-for-using-ai-in-role",
+      "title": "‘We didn’t vote for ChatGPT’: Swedish PM under fire for using AI in role",
+      "content": "The Swedish prime minister, Ulf Kristersson, has come under fire after admitting that he regularly consults AI tools for a second opinion in his role running the country. Kristersson, whose Moderate party leads Sweden’s centre-right coalition government, said he used tools including ChatGPT and the French service LeChat. His colleagues also used AI in their daily work, he said. Kristersson told the Swedish business newspaper Dagens industri: “I use it myself quite often. If for nothing else than for a second opinion. What have others done? And should we think the complete opposite? Those types of questions.” Tech experts, however, have raised concerns about politicians using AI tools in such a way, and the Aftonbladet newspaper accused Kristersson in a editorial of having “fallen for the oligarchs’ AI psychosis”. “You have to be very careful,” Simone Fischer-Hübner, a computer science researcher at Karlstad University, told Aftonbladet, warning against using ChatGPT to work with sensitive information. Kristersson’s spokesperson, Tom Samuelsson, later said the prime minister did not take risks in his use of AI. “Naturally it is not security sensitive information that ends up there. It is used more as a ballpark,” he said. But Virginia Dignum, a professor of responsible artificial intelligence at Umeå University, said AI was not capable of giving a meaningful opinion on political ideas, and that it simply reflects the views of those who built it. “The more he relies on AI for simple things, the bigger the risk of an overconfidence in the system. It is a slippery slope,” she told the Dagens Nyheter newspaper. “We must demand that reliability can be guaranteed. We didn’t vote for ChatGPT.”",
+      "source": "guardian",
+      "extracted_at": "2025-08-06T14:39:20.926845",
+      "word_count": 273,
+      "category": "technology",
+      "ai_analysis": {
+        "headline": "Ulf Kristersson uses AI tools for second opinion",
+        "summary": "Swedish Prime Minister Ulf Kristersson has admitted to using AI tools like ChatGPT and LeChat for a second opinion.",
+        "key_topics": [
+          "AI in politics"
+        ],
+        "sentiment": "neutral",
+        "urgency": "low",
+        "entities": {
+          "person": [
+            "Ulf Kristersson"
+          ],
+          "org": [
+            "Moderate party",
+            "LeChat"
+          ]
+        }
+      },
+      "summary": "Swedish Prime Minister Ulf Kristersson has admitted to using AI tools like ChatGPT and LeChat for a second opinion.",
+      "topics": [
+        "AI in politics"
+      ],
+      "sentiment": "neutral",
+      "urgency": "low",
+      "entities": []
+    },
+    {
+      "url": "https://www.theguardian.com/business/2025/aug/06/two-misleading-heat-pump-adverts-banned-uk-watchdog",
+      "title": "Two ‘misleading’ heat pump adverts banned by UK watchdog",
+      "content": "Two more “misleading” adverts promoting heat pumps have been banned by the UK’s advertising watchdog. A week after the Advertising Standards Authoritybanned an Octopus Energy adthat claimed consumers could have a heat pump installed for as little as £500, it has taken action against adverts from the home heating supplier Aira and from EDF Energy. The ASA found that the two ads, which appeared online, omitted key information about the eligibility criteria for government funding available for installing the pumps. The government’sboiler upgrade schemefor England and Wales provides grants of £7,500 to householders who switch from gas boilers to heat pumps. A similar programme, theHome Energy Scotland grant and loan scheme, runs in Scotland. The UK government has a target of 600,000 heat pump installations annually by 2028, but there have been claims thatthe current take-up is too low. The Resolution Foundation thinktank said in April that “the rollout of heat pumps is slow, with fewer than 100,000 fitted into British homes in 2024”. An ad on a Meta platform for Aira, seen in March, said: “Ditch your gas boiler for an Aira heat pump today … £7,500 grant available.” EDF’s Google advert in February said: “Get a £7,500 grant – EDF air source heat pumps.” The ads were identified for investigation by an ASA system that uses artificial intelligence to check ads in specific sectors. The watchdog said of both promotions that “the ad gave the impression consumers would be automatically eligible to receive a government grant of £7,500, and it did not make clear the government funding for a heat pump was subject to eligibility”. It added: “We considered that was material information that should have been included. Because the ad omitted material information, we concluded it was likely to mislead.” The ASA said there were a number of eligibility criteria that consumers needed to satisfy in order to qualify for funding for a heat pump, and that these differed between the two official schemes.",
+      "source": "guardian",
+      "extracted_at": "2025-08-06T14:39:24.909954",
+      "word_count": 327,
+      "category": "business",
+      "ai_analysis": {
+        "headline": "Two more heat pump adverts banned by UK's advertising watchdog",
+        "summary": "Brief summary of the article",
+        "key_topics": [
+          "heat pumps",
+          "government funding"
+        ],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": {
+          "org1": "Aira",
+          "org2": "EDF Energy"
+        }
+      },
+      "summary": "Brief summary of the article",
+      "topics": [
+        "heat pumps",
+        "government funding"
+      ],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.theguardian.com/business/2025/aug/06/miner-glencore-decides-against-moving-stock-market-listing-from-london-to-us",
+      "title": "Miner Glencore decides against moving stock market listing from London to US",
+      "content": "The FTSE 100 miner Glencore has decided to retain its stock market listing in London, rejecting calls for it to move to the US in a boost for theLondon Stock Exchange. It reported a net loss of $655m (£492m) in the first half of 2025, almost triple the $233m loss during the same period last year, amid lower coal prices, copper production problems and uncertainty caused by Donald Trump’s stop-start tariffs, including on US mineral imports. In response, the company launched a $1bn cost-cutting programme to try to shore up profits. Glencore hadlaunched the listing review in February, with the chief executive, Gary Nagle, saying the company needed to “get the right and optimal valuation for our stock”, but on Wednesday he said the company was happy with its London listing. Many company bosses have argued that having a US primary listing, or a secondary listing known as an American depositary receipt, would offer British companies a higher valuation because there is a larger pool of investors. The company cautioned that the position could change in the future, and it would “continue to monitor market developments and keep this topic under review”. Glencore was valued at £35.9bn on Tuesday evening, making it the 21st largest of the FTSE 100 companies by market capitalisation. Its loss would have been one of the biggest sustained by theLondonStock Exchange. Retaining its position in London will mean that Glencore will remain as part of theFTSE100 index, whereas there would be uncertainty over whether it would be eligible for the equivalent S&P 500 index in the US without changing its domicile. Get set for the working day – we'll point you to all the business news and analysis you need every morning after newsletter promotion Glencore said its first-half performance was an “overall solid result, against a macroeconomic environment that was heavily influenced by US tariff policy uncertainty and tensions in the Middle East”.",
+      "source": "guardian",
+      "extracted_at": "2025-08-06T14:39:28.062860",
+      "word_count": 319,
+      "category": "business",
+      "ai_analysis": {
+        "headline": "Glencore to retain London listing",
+        "summary": "Company rejects US move, boosts LSE",
+        "key_topics": [
+          "FTSE 100",
+          "London Stock Exchange"
+        ],
+        "sentiment": "neutral",
+        "urgency": "medium",
+        "entities": {
+          "org1": "Glencore",
+          "location1": "London"
+        }
+      },
+      "summary": "Company rejects US move, boosts LSE",
+      "topics": [
+        "FTSE 100",
+        "London Stock Exchange"
+      ],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.theguardian.com/world/2025/aug/05/wildfires-canada-us-air-quality-alerts",
+      "title": "Canada wildfires: 81 million Americans under air quality alerts as blazes rage",
+      "content": "Hundreds ofwildfirescontinued to burn acrossCanadaand parts of the US on Tuesday sending smoke from the blazes across the region and reducing air quality in both countries. US air quality tanked from the Great Lakes region to the north-east, making skies hazy from Minneapolis to New York City and even prompting a ground stop at Boston’s Logan international airport due to “low visibility” on Monday. Detroit,New York CityandChicagocontinued to record some of the worst air quality in the world on Tuesday, according toIQAir, ranking fourth, 10th and 11th respectively. InCanada, Montreal and Toronto had seen significant improvements by Tuesday and no longer ranked in the top 20 for unhealthy air. About 81 million Americans remain under air quality alerts in Minnesota, Wisconsin, Michigan, northern Indiana, Pennsylvania, New York, New Jersey, Connecticut, Massachusetts, Vermont, Rhode Island, New Hampshire, Delaware and Maine, according to theNational Weather Service. It is expected to improve for most areas by Wednesday. A high-pressure system parked over the midwest is trapping the smoke in place, causing air quality issues to linger for several days, according to theMichigan Department of Environment, Great Lakes, and Energy. There are 747 active wildfires currently burning across Canada, with 507 – over two-thirds – of them out-of-control, according to theCanadian Interagency Forest Fire Centre(CIFFC), a non-profit organization that is owned by government agencies, including 165 in Manitoba, 134 in British Columbia, and 111 in Northwest Territories. Most of the current fires that are causing the poor, smoggy air quality and reduced visibility are connected to warmer-than-average temperatures, drought conditions, decreased levels of snowpack and low soil moisture, according to Natural Resources Canada. All of those factors are driven by global heating, NRC says. In the western US, ahuge wildfirein central California – the Gifford fire – has raged through 72,460 acres in the Los Padres national forest and is only 7%contained, threatening hundreds of homes and so far injuring three people. Firefighters have been battling the blaze, which grew out of several smaller fires that erupted along State Route 166, affecting Santa Barbara and San Luis Obispo counties, since Friday. A warming and drying trend was expected to continue from Wednesday through the weekend, with temperatures up to 90F to 100F (32C to 38C) on Thursday and Friday, with increasing fire behavior, officials said. Red flag warnings remain in place for parts of Nevada, Utah, Colorado and Wyoming due to very dry conditions, low humidity and gusty winds, with western fires creating smoky skies from Los Angeles to San Diego and to Las Vegas.",
+      "source": "guardian",
+      "extracted_at": "2025-08-06T14:39:31.980421",
+      "word_count": 421,
+      "category": "world",
+      "ai_analysis": {
+        "headline": "Main headline",
+        "summary": "Brief summary",
+        "key_topics": [
+          "Wildfires in Canada and US",
+          "Air Quality"
+        ],
+        "sentiment": "negative",
+        "urgency": "high",
+        "entities": {
+          "locations": [
+            "Canada",
+            "US",
+            "Minnesota",
+            "Wisconsin",
+            "Michigan",
+            "Indiana",
+            "Pennsylvania",
+            "New York",
+            "New Jersey",
+            "Connecticut",
+            "Massachusetts",
+            "Vermont",
+            "Rhode Island",
+            "New Hampshire",
+            "Delaware",
+            "Maine"
+          ],
+          "organizations": [
+            "National Weather Service"
+          ]
+        }
+      },
+      "summary": "Brief summary",
+      "topics": [
+        "Wildfires in Canada and US",
+        "Air Quality"
+      ],
+      "sentiment": "negative",
+      "urgency": "high",
+      "entities": []
+    },
+    {
+      "url": "https://www.bbc.com/news/articles/c3v3w62ekq2o",
+      "title": "Why Donald Trump is talking about actress Sydney Sweeney",
+      "content": "President Donald Trump has praised actress Sydney Sweeney in the wake of a social media backlash against an advertisement she features in.\"Sydney Sweeney, a registered Republican, has the HOTTEST ad out there,\" he wrote in a Truth Social post on Monday. \"Go get 'em Sydney!\"The Emmy-nominated actress, who starred in Euphoria and The White Lotus, appears in a jeans advertisement for American Eagle where she says: \"Genes are passed down from parents to offspring, often determining traits like hair colour, personality and even eye colour. My jeans are blue.\"Some criticised the 27-year-old blue-eyed star's wordplay in the commercial, which sparked a debate over race and beauty standards.American Eagle has defended the advert, saying it is purely referring to the company's denim jeans. American Eagle released the advertising campaign with Sweeney on 23 July.The slogan \"Sydney Sweeney has great jeans\" appeared on television, social media and on the outside of storefronts.Almost instantly, it received pushback from some on social media.They criticised the advert's genes pun - including one line which said the blonde-haired, blue-eyed actress \"has great jeans\" - as echoing rhetoric associated with eugenics, the discredited belief that humanity could be improved through selective breeding.Others, however, backed Sweeney and described the outrage as overblown.Reports later surfaced that Sweeney is a registered Republican in Florida. Shortly after, Trump made comments about the row and expressed his support for the actress, whom he described as a \"registered Republican\".Sweeney, meanwhile, has not commented on the backlash or confirmed her political affiliation. On Sunday, reporters travelling with the US president asked him about Sweeney.\"You'd be surprised at how many people are Republicans,\" Trump said after a reporter stated that the White Lotus star is a registered Republican.\"That's what I wouldn't have known, but I'm glad you told me that. If Sydney Sweeney is a registered Republican, I think her ad is fantastic,\" Trump said on Sunday.Even before Trump weighed in, the saga had been the focus of conservative media with some suggesting the advert had been not only a great promotion for American Eagle - but also for the political party.",
+      "source": "bbc",
+      "extracted_at": "2025-08-06T14:40:42.598294",
+      "word_count": 347,
+      "category": "general",
+      "ai_analysis": {
+        "headline": "President Donald Trump praises Sydney Sweeney",
+        "summary": "Sydney Sweeney, a registered Republican, has been praised by President Donald Trump after a social media backlash against an advertisement she features in.",
+        "key_topics": [
+          "Trump",
+          "Sweeney",
+          "American Eagle"
+        ],
+        "sentiment": "positive",
+        "urgency": "low",
+        "entities": {
+          "person1": "Sydney Sweeney",
+          "org1": "American Eagle"
+        }
+      },
+      "summary": "Sydney Sweeney, a registered Republican, has been praised by President Donald Trump after a social media backlash against an advertisement she features in.",
+      "topics": [
+        "Trump",
+        "Sweeney",
+        "American Eagle"
+      ],
+      "sentiment": "positive",
+      "urgency": "low",
+      "entities": []
+    },
+    {
+      "url": "https://www.bbc.com/news/articles/cvg3xrrzdr0o",
+      "title": "Trump fires lead official on economic data as tariffs cause market drop",
+      "content": "US President Donald Trump has fired the boss of one of America's most important economic institutions hours after weaker-than-expected jobs data stoked further alarm about his tariff policy.On social media Trump claimed that Erika McEntarfer, commissioner of the Bureau of Labor Statistics (BLS), had \"RIGGED\" jobs figures \"to make the Republicans, and ME, look bad\".The unprecedented move by the White House sparked accusations that Trump was politicising economic data.The Senate's top Democrat, Chuck Schumer, said the president was \"a bad leader\" who \"shoots the messenger\" for weak statistics. US stock markets wererattled on Friday after Trump, a Republican, forged ahead with his plans to raise import tariffs on goods from countries around the world.Figures were then released by BLS showing that employers in the US added just 73,000 jobs in July, far below forecasts of 109,000 new roles.The agency also revised down employment growth in May and June, reporting 250,000 fewer jobs than previously thought. It was the largest downward revision in employment figures - apart from the Covid-era - since 1979.It is not unusual for the BLS to amend jobs figures as more data comes to light, however. During Joe Biden's presidency, statistics for 12 months over 2023-4 were retroactively revised downward by 818,000 jobs.Though this month's changes were much larger than usual, analysts said the updates were consistent with other data showing slowdown.The president posted on Truth Social on Friday: \"The Economy is BOOMING under 'TRUMP.'\"But Heather Long, chief economist at the Navy Federal Credit Union, said the job figures were a \"gamechanger\", adding that \"the labor market is deteriorating quickly\" because of uncertainty caused by Trump's tariffs.The president has dismissed concerns about his tariff plans, which he says will boost manufacturing in the US and rebalance global trade.But data this week and a string of updates from companies on tariff costs have made those forecasts harder to ignore.On the decision to sack McEntarfer, former US Treasury Secretary Larry Summers said: \"Firing the head of a key government agency because you don't like the numbers they report, which come from surveys using long established procedures, is what happens in authoritarian countries, not democratic ones.\"Friends of BLS, a group whose members include two former commissioners of the agency, said: \"When leaders of other nations have politicized economic data, it has destroyed public trust in all official statistics and in government science.\"McEntarfer called her time as commissioner \"the honour of my life\", while describing the agency's work as \"vital and important\". Leading US stock market indices all closed sharply lower on Friday.Trump has attacked key economic figures in the past, most recently Jerome Powell, chair of the US Federal Reserve, as the central bank continues to leave interest rates unchanged.Trump is demanding a cut, but the Fed is holding fire until it sees the full impact of tariffs on the US economy.In the aftermath of the jobs report, Trump launched a further salvo at Powell, stating he should also be put \"out to pasture\".A member of the Fed's rate-setting committee, Adriana Kugler, is resigning early giving Trump an opportunity to install someone new. Her term was due to end next January.The head of the Labour Department, which oversees the BLS, wrote on social media that the agency's deputy commissioner William Wiatrowski would step into the role during the search for a replacement.The Labour Department did not immediately respond to a request for comment.Some analysts speculated that the jobs data could reflect a hit to small businesses, which are typically slower to respond to surveys and are especially vulnerable to tariffs.McEntarfer worked for the government for more than 20 years before being nominated by Biden to lead the BLS in 2023. She was later confirmed near unanimously by the US Senate, including by current Vice-President JD Vance, who was then an Ohio senator.Michael Strain, director of economic policy studies at the right-leaning American Enterprise Institute, defended Entarfer, saying she had conducted herself with \"great integrity\".\"It is imperative that decisionmakers understand that government statistics are unbiased and of the highest quality. By casting doubt on that, the President is damaging the United States,\" he wrote on social media.Jed Kolko, a senior fellow at the Peterson Institute for International Economics, said the firing raised serious alarm.\"For six months, I've said that threats to economic data have been more collateral damage than intentional harm. No longer. Firing the head of the BLS is five-alarm intentional harm to the integrity of US economic data and the entire statistical system,\" he wrote on social media.Trump defended the decision and said her departure was needed to ensure there were \"people that we can trust\" in these posts.\"Why should anybody trust numbers?\" the presi",
+      "source": "bbc",
+      "extracted_at": "2025-08-06T14:40:45.780712",
+      "word_count": 821,
+      "category": "general",
+      "ai_analysis": {
+        "headline": "US President Donald Trump fires BLS commissioner Erika McEntarfer",
+        "summary": "Brief summary of the article",
+        "key_topics": [
+          "Trump",
+          "BLS",
+          "jobs data"
+        ],
+        "sentiment": "negative",
+        "urgency": "high",
+        "entities": {
+          "person1": "Donald Trump",
+          "org1": "Bureau of Labor Statistics"
+        }
+      },
+      "summary": "Brief summary of the article",
+      "topics": [
+        "Trump",
+        "BLS",
+        "jobs data"
+      ],
+      "sentiment": "negative",
+      "urgency": "high",
+      "entities": []
+    },
+    {
+      "url": "https://www.bbc.com/news/articles/c776njyl74po",
+      "title": "Besieged Sudan city residents face starvation, UN warns",
+      "content": "The UN's food agency has warned that families trapped within the besieged Sudanese city of el-Fasher face starvation.The World Food Programme (WFP) said it had not been able to deliver food to the city in the western Darfur region by road for more than a year.El-Fasher has been surrounded by paramilitary fighters from the Rapid Support Forces (RSF) for nearly 16 months - determined to seize it from Sudan's army.The WFP warning comes as local activists have already begun reporting deaths by starvation in the city, which is still home to about 300,000 people. Sudan was plunged into a civil war in April 2023 after a vicious power struggle erupted between the army and its former ally, the RSF - creating one of the world's worst humanitarian crises.The UN's children's agency (Unicef) has also issued a statement saying malnutrition is rife across the country, with many children \"reduced to skin and bones\".Sudan war: A simple guide to what is happeningSudan in danger of self-destructing as conflict and famine reignSudanese eating charcoal and leaves to survive, aid agency warns The WFP warning echoes a recent appeal for urgent support from the North Darfur Governor Al-Hafiz Bakhit, who said the living situation in el-Fasher had become unbearable.Bakhit is aligned with Sudan's military-led government, which is trying to retain control of the city, its last foothold in Darfur.The RSF's battle to seize el-Fasher from the Sudanese armyhas intensified in recent months, after the paramilitaries were driven out of the capital, Khartoum.UN statistics in early July showed that 38% of children under the age of five in camps for internally displaced people within and near el-Fasher suffered from acute malnutrition.The WFP said severe food shortages had drastically driven up prices for scarce supplies in el-Fasher, and cited reports that people were eating animal fodder and food waste to try to survive.The agency did not name the party responsible - but the RSF has cut trade routes and blocked supply lines to the city.\"Everyone in el-Fasher is facing a daily struggle to survive,\" said Eric Perdison, WFP's regional director for eastern and southern Africa.\"People's coping mechanisms have been completely exhausted by over two years of war. Without immediate and sustained access, lives will be lost,\" he added.The agency quoted an eight-year-old girl, Sondos, who had fled the city with five family members.\"In el-Fasher there was a lot of shelling and hunger. Only hunger and bombs,\" the girl said, adding that the family had been surviving on only millet.The WFP said it had trucks loaded with food and nutrition assistance ready to go, and had received clearance from the Sudanese government to proceed to el-Fasher.It is still waiting for word from the RSF on whether it would support a pause in fighting to allow the goods into the city.The UN has been pushing for a week-long humanitarian truce since early June, when a UN convoy on the way to el-Fasher was attacked - with the army and the RSF blaming each other for the strike.Sudan's state news agency reported that head of the armed forces Gen Abdel Fattah al-Burhan - the country's de facto leader - had agreed to the temporary ceasefire.The RSF did not officially respond. However, reports quoting RSF advisers said the group had rejected the initiative as it believed the truce would be used to facilitate the delivery of food and ammunition to \"Burhan's besieged militias\" inside el-Fasher.They also claimed the RSF and its allies were setting up \"safe routes\" for civilians to leave the city.Last month the International Organization for Migration (IOM) said more than one million people had fled el-Fasher since the conflict began,including those from the nearby Zamzam camp that was seized by the RSF in April.The BBC has heard first-hand accounts of their desperate flight from intensified bombing of el-Fasher, and attacks by RSF-allied gangs on the road.The WFP said it had made modest progress in delivering food assistance to some other parts of Darfur, but said those fragile gains risked being reversed when roads were closed by the coming rainy season.Unicef's Sudan representative Sheldon Yett also said some conditions were slowly improving in areas of central Sudan, which had recently become accessible to aid workers after the Sudanese army drove out RSF fighters.But he said resources were stretched to the limit because of recent funding cuts, apparently referring to US President Donald Trump administration's drastic decrease in international aid.\"It is a looming catastrophe,\" he said.\"We are on the verge of irreversible damage to an entire generation of children, not because we lack the knowledge or the tools to save them, but because we are collectively failing to act with the urgency, and at the scale this crisis demands. We need access to these children.\" BBC smuggles in phones to reveal hunger and fearLast surgeons standing in Sudan's siege cityThe mother and children trapped between",
+      "source": "bbc",
+      "extracted_at": "2025-08-06T14:40:48.849796",
+      "word_count": 829,
+      "category": "general",
+      "ai_analysis": {
+        "location1": "el-Fasher",
+        "org1": "UN",
+        "person1": ""
+      },
+      "summary": "No summary available",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.bbc.com/news/articles/cvg3pp52m65o",
+      "title": "Great Barrier Reef suffers worst coral decline on record",
+      "content": "Parts of the Great Barrier Reef have suffered the largest annual decline in coral cover since records began nearly 40 years ago, according to a new report.Northern and southern branches of the sprawling Australian reef both suffered their most widespread coral bleaching,the Australian Institute of Marine Science (AIMS)found.Reefs have been battered in recent months by tropical cyclones and outbreaks of crown-of-thorns starfish that feast on coral, but heat stress driven by climate change is the predominant reason, AIMS said.AIMS warns the habitat may reach a tipping point where coral cannot recover fast enough between catastrophic events and faces a \"volatile\" future. The 'underwater bushfire' cooking Australia's reefsA really simple guide to climate change AIMS surveyed the health of 124 coral reefs between August 2024 and May 2025. It has been performing surveys since 1986.Often dubbed the world's largest living structure, the Great Barrier Reef is a 2,300km (1,429-mile) expanse of tropical corals that houses a stunning array of biodiversity. Repeated bleaching events are turning vast swaths of once-vibrant coral white.Australia's second largest reef, Ningaloo – on Australia's western coast – has also experienced repeated bleaching, and this year both major reefs simultaneously turned white for the first time ever.Coral is vital to the planet. Nicknamed the sea's architect, it builds vast structures that house an estimated 25% of all marine species.Bleaching happens when coral gets stressed and turns white because the water it lives in is too hot. Stressed coral will probably die if it experiences temperatures 1C (1.8F) above its thermal limit for two months. If waters are 2C higher, it can survive around one month.Unusually warm tropical waters triggeredwidespread coral bleaching on the Great Barrier Reef in 2024and in the first few months of 2025, the sixth such event since 2016.As well as climate change,natural weather patterns like El Niñocan also play a role in mass bleaching events.The reef has \"experienced unprecedented levels of heat stress, which caused the most spatially extensive and severe bleaching recorded to date,\" the report found.Any recovery could take years and was dependent on future coral reproduction and minimal environmental disturbance, according to the report.In the latest AIMS survey results, the most affected coral species were the Acropora, which are susceptible to heat stress and a favoured food of the crown-of-thorns starfish.\"These corals are the fastest to grow and are the first to go,\" AIMS research lead Dr Mike Emslie told ABC News.\"The Great Barrier Reef is such a beautiful, iconic place, it's really, really worth fighting for. And if we can give it a chance, it's shown an inherent ability to recover,\" he said. There has been some success with the Australian government's crown-of-thorns starfish culling programme, which has killed over 50,000 starfish by injecting them with vinegar or ox bile.\"Due to crown-of-thorns starfish control activities, there were no potential, established, or severe outbreaks of crown-of-thorns starfish recorded on Central GBR reefs in 2025,\" the AIMS report noted.The creatures are native to the Great Barrier Reef and are capable of eating vast amounts of coral. But since the 1960s their numbers have increased significantly, with nutrients from land-based agriculture run-off regarded as the most likely cause. Richard Leck from the global environmental charity WWF said the report shows that the reef is an \"ecosystem under incredible stress\" and scientists are concerned about what happens when \"the reef does not keep bouncing back the way it has,\" he told news agency AFP.Leck said some coral reefs around the world are already beyond recovery, warning the Great Barrier Reef could suffer the same fate without ambitious and rapid climate action.The Great Barrier Reef has been heritage-listed for over 40 years, but Unesco warns the Australian icon is \"in danger\" from warming seas and pollution.",
+      "source": "bbc",
+      "extracted_at": "2025-08-06T14:40:52.809954",
+      "word_count": 620,
+      "category": "general",
+      "ai_analysis": {
+        "location": "Australia"
+      },
+      "summary": "No summary available",
+      "topics": [],
+      "sentiment": "neutral",
+      "urgency": "medium",
+      "entities": []
+    },
+    {
+      "url": "https://www.bbc.com/news/articles/cp3l4qz1l9qo",
+      "title": "Will new greener brake pads be more expensive?",
+      "content": "Garage owner Kevan Gibbons has noticed many changes in his 45 years in the motor trade.Cars are much bigger than when he started out. Driving styles have changed too, with more frequent stopping.All that starting and stopping, which tends to happen more when driving in urban areas, wears down brakes faster.So do heavier vehicles and higher temperatures.Brake pad quality and prices have also lowered over time, in Mr Gibbons' experience.This is significant because \"the poorer the quality, the more dust you get\", he explains. There are two main ways that manufacturers will reduce brake emissions, Mr Cuenot says.The cheapest method involves applying a coating that strengthens brake discs and thus reduces wear. Manufacturers can also change the composition of the brake pads to lower-wear materials.Different regions have embraced different brake pad components, with a focus on either performance or comfort. Africa, Europe, Latin America and South Asia tend to use low-steel brake pads, which are more responsive to the driver.Non-asbestos organic brake pads are used more in North America and East Asia. They allow smoother driving over long distances, as well as significant reductions in PM10.There are also concerns about the toxicity of brake pad components, which can affect water quality and human health. The EU bans asbestos in brake pads, while California goes further in also restricting copper.Euro 7 does not further limit materials in brake pads. In general, EIT Urban Mobility is concerned that low-wear brake systems might use more toxic materials. But some manufacturers have decided to go further than the regulations. The Greentell brake set of Italian brake manufacturer Brembo does not contain copper, cobalt or nickel.Greentell relies on a technique called laser metal deposition, which uses a high-powered laser beam to melt a material (such as a powdered metal) and layer it onto a surface.Fabiano Carminati, Brembo's head of brake-disc development, says that the company chose laser metal deposition for this premium brake product because it produces the best results in terms of both emissions reduction and driving enjoyment.Brembo reports that with Greentell, PM10 emissions are reduced by around 60 to 90% in lab-based testing, depending on the vehicle and its original braking system.The auto parts maker Tenneco also offers copper-free, lower-emissions brake products. According to the company, its Fuse+ brake pads, which use a new friction material, reduced PM10 emissions by 60% in internal tests.They also help reduce noise – an aspect that drivers of electric vehicles tend to notice more, such as squeaky brakes. As for other materials, EIT Urban Mobility estimates that replacing grey cast iron discs with carbon-ceramic composite discs reduces PM10 by 81%.Particle filters can also be fitted to collect the brake dust. But regularly maintaining the filter may be a burden for the vehicle owner, Mr Cuenot says. And \"if you don't maintain the filter, then the emissions will go in the atmosphere.\"Drum brakes might also see a resurgence because of Euro 7. In drum brakes, friction is generated by brake shoes pressing against the interior of a rotating drum. Because \"they keep everything inside the drum,\" as Mr Cuenot says, the particles are also contained.Tenneco has noticed that though drum brake demand in the automotive aftermarket was previously declining rapidly, this has slowed.According to EIT Urban Mobility, drum brakes produce around 23% less wear than disc brakes, which involve a rotating disc and brake pads. However, drum brakes have typically been less durable than disc brakes, particularly in high heat.With less-emitting brake systems, drivers might eventually notice less brake dust accumulating on the rims of their wheels, according to Mr Cuenot. Car makers, meanwhile, may notice more expensive brake parts. Companies will have to contend with the added costs of not just research and development and different materials, but also potentially new testing systems to comply with regulations.Luxury and premium vehicles may already be fitted out with low-emissions brake systems, which are costlier. The EU regulations will lead to these being extended to more affordable cars as well.But the picture will be different in places without limits on non-exhaust emissions, like the UK.In Mr Gibbons' experience, working in Manchester in the north of England, nine out of 10 customers don't care about the health or environmental effects of things like brake dust.Given the high cost of living, \"it just comes down to one word, and that's money.\"On the plus side, lowering brake emissions should improve air quality. But mobility experts emphasise that this is only a very limited solution to the health and environmental effects of cars, including electric ones.\"I think it's good that there is a specific and concrete call for action,\" Ms Diaz says. \"It's absolutely necessary.\" But she stresses that bigger wins will come from reor",
+      "source": "bbc",
+      "extracted_at": "2025-08-06T14:40:55.652794",
+      "word_count": 835,
+      "category": "general",
+      "ai_analysis": {
+        "headline": "null",
+        "summary": "null",
+        "key_topics": [
+          "null"
+        ],
+        "sentiment": "null",
+        "urgency": "null",
+        "entities": {
+          "person1": "Kevan Gibbons",
+          "org1": "BBC",
+          "location1": "Africa"
+        }
+      },
+      "summary": "null",
+      "topics": [
+        "null"
+      ],
+      "sentiment": "null",
+      "urgency": "null",
+      "entities": []
+    },
+    {
+      "url": "https://www.bbc.com/news/articles/ce3jl1kgyv0o",
+      "title": "Chess grandmaster Carlsen wins at Esports World Cup",
+      "content": "Number one grandmaster, Magnus Carlsen, has won the inaugural online chess competition at the Esports World Cup. The 34-year-old Norwegian will take home $250,000 (around £188,000).The Esports World Cup (EWC) being held in Riyadh, Saudi Arabia is one of the biggest multi-discipline tournaments in competitive professional gaming.The inclusion of chess in this year's schedule was somewhat controversial, but the tournament's organisers argued it counted as an esport as it is played by millions of people of all ages. This is the second time the EWC has been staged and it comes with a total prize pot of around $70m (£50m).Over a period of seven weeks, teams from around the world compete across 25 popular games, including Call of Duty, Street Fighter and League of Legends.The EWC said including chess this year has seen the game reach a \"new milestone\", 139 years after the first World Chess Champion was crowned.At the Esports world cup, competitors sit at their computer on a stage in front of a live audience, wearing heart-rate monitors. Much like with traditional sport, there are large screens, big name sponsors and commentators.A number of grandmasters took part in the online competition, which saw players go through a group stage before the top-scorers made it to the playoffs.It was the world's best traditional chess player who cinched the title, after beating number eight Alireza Firouzja.Carlsen is no stranger toembracing modernity in the game. Last year, he said he would return to a major chess competition after the sport's governing body agreed torelax its dress code.Carlsen had quit the World Rapid and Blitz Chess Championships in New York, where he was defending his title, when he was told he could not continue playing while wearing jeans.\"It's been an amazing show, unlike anything that I've seen so far,\" said Carlsen after lifting the gold-plated EWC trophy.\"I really hope that this is a big part of the future for chess.\"Maybe we can get on a bigger stage next time,\" he added as it had proved popular at the tournament.",
+      "source": "bbc",
+      "extracted_at": "2025-08-06T14:41:00.852678",
+      "word_count": 337,
+      "category": "general",
+      "ai_analysis": {
+        "headline": "Magnus Carlsen wins inaugural online chess competition at Esports World Cup",
+        "summary": "Carlsen takes home $250,000 prize",
+        "key_topics": [
+          "Esports World Cup",
+          "chess"
+        ],
+        "sentiment": "positive",
+        "urgency": "high",
+        "entities": {
+          "person1": "Magnus Carlsen",
+          "org1": "Esports World Cup",
+          "location1": "Saudi Arabia"
+        }
+      },
+      "summary": "Carlsen takes home $250,000 prize",
+      "topics": [
+        "Esports World Cup",
+        "chess"
+      ],
+      "sentiment": "positive",
+      "urgency": "high",
+      "entities": []
+    }
+  ]
+}
